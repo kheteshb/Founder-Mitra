@@ -1,0 +1,166 @@
+We're very excited
+about OpenAI's
+Codex agent that was just launched on Friday.
+And I'm thrilled to have Sam Altman join us virtually.
+Welcome, Sam, to Build.
+Thank you.
+Thank you for having me.
+Hey.
+You know,
+one of the things I know
+you've thought a lot about,
+you know, all these various form factors
+the developers used for software engineering,
+of course, you did the CLI, and now,
+last week you did, the Coding Agent.
+You want to talk a little bit,
+Sam, sort of the vision
+you have for how software engineering evolves
+and actually how developers
+will use all of these various form
+factors together?
+Yeah.
+So Satya,
+you and I have been talking about this
+for a long time.
+In fact,
+the very first version of Codex,
+I think it was all the way back to 2021,
+one of the very first things
+we did together, in GitHub.
+And we've been talking
+about how someday we'd get to like, 
+a real agentic coding experience.
+And it's kind of wild to me
+that it's finally here.
+I think this is one of the biggest changes
+to programing that I've ever seen.
+But this idea that you now
+have a real virtual
+teammate that you can assign work to,
+that you can say, hey,
+go off and do some of the stuff
+you were just doing
+and increasingly more advanced things,
+you know, at some point
+say like,
+I got a big idea
+or go off and work for a couple of days and do it,
+and then you can issue many requests in parallel
+that you can be fixing
+bugs, implementing new features,
+answering questions about the code.
+This is like
+true software engineering task delegation.
+And I think it only get better from here.
+But, this is
+just a tremendously exciting moment.
+It integrates very deeply with GitHub.
+You can give it access
+to a repo in an environment,
+and you can get some pretty amazing stuff done.
+Yeah, I know it's really exciting to see that.
+And it's also sort of great to have developers
+stay in the flow, work
+with essentially peer programmers,
+you know, agents as well as other,
+you know, people that we collaborate with
+and just have the developer process itself
+and the life cycle get faster.
+You know, obviously
+you're also working on a lot of models
+and are very fantastic.
+In fact, we've had a chance to sort of
+sim-ship a lot of the models you guys have built.
+Just tell us a little bit about what's
+sort of coming as far as the model roadmap itself.
+The models are already very smart.
+They will continue to get smarter, too.
+But I think one of the most exciting things is
+the models will get simpler to use.
+You won't have so many to pick from.
+It'll just sort of automatically
+do the right thing.
+They'll get much more reliable.
+You'll be able to trust them for much more.
+There'll be a lot more features
+like multimodality
+and great tool use and integration.
+It'll be closer to the
+"It just works," you know, it can -
+I can talk to it.
+I can do a complicated coding agentic thing.
+I can rely on it.
+I think people are going to be surprised
+at how much,
+how fast we're going
+to make progress in those directions now.
+Yeah, I know we're very excited
+about your model roadmap.
+And obviously,
+you know, when you look at ChatGPT,
+it's the most at-scale, stateful
+agentic app today that you guys built.
+And of course, Codex is another sort of agent app
+that you built.
+And this conference is all about unpacking
+so that every developer can,
+in some sense, build these new agentic apps.
+You know,
+that use the model,
+do their own model scaffolding,
+go on to even do multi-agent orchestration
+and so on.
+You know, any advice you have as people build out
+these high-scale production stateful agentic apps,
+Sam, based on obviously
+what you guys have been doing and leading?
+I think one of the
+hardest, most difficult things to manage about
+this is just the rate of change.
+You know, if you think about
+what was possible
+two years ago or one year ago
+or now and, what will be possible
+another year or two years
+sort of planning
+for this incredible increase in model power
+and how -
+how people are going to build
+products and software in companies
+in the kind of near future
+and really leaning into the new tools
+and the sort of new workflows that are possible.
+Again, we haven't seen many technological shifts
+like this in history,
+but every time one has come, like leaning in early
+and hard has been very rewarded.
+And that's absolutely well-said
+because at some level,
+one of the things
+we want to really unpack at this conference
+is what's that app server
+that allows you
+to take the latest new sample that comes,
+and keep moving at that pace,
+because I think that's the challenge
+we have, as developers
+building these applications.
+But it's fantastic. Again, go ahead.
+It was just going to say
+it was amazing
+to watch over the last few months
+as we were working on Codex internally, you know,
+there are always a few people
+that are the early adopters
+and how quickly
+the people who were just using Codex
+all day changed their workflow.
+And just the incredible amount
+they were able to do relative to someone else
+was quite interesting.
+It's fantastic.
+Thank you so much, Sam.
+Thanks for the partnership.
+See you again at Build again.
+Alright, thank you.

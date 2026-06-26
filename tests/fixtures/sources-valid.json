@@ -1,0 +1,36 @@
+{
+  "sources": [
+    {
+      "title": "Sample Sam Altman Interview",
+      "url": " https://example.com/sam-altman-interview/?utm_source=deep-research&utm_medium=referral ",
+      "source_name": "Example Podcast",
+      "author_or_host": "Sample Host",
+      "published_at": "2021-01-02T00:00:00Z",
+      "source_type": "interview",
+      "primary_or_secondary": "primary",
+      "transcript_available": "yes",
+      "transcript_url": "https://example.com/sam-altman-interview/transcript",
+      "video_audio_url": "https://example.com/sam-altman-interview/audio",
+      "approximate_length": "45 minutes",
+      "topic_tags": ["startups", "leadership"],
+      "relevance_score": "8",
+      "include_in_corpus": "yes",
+      "inclusion_reason": "Useful sample source for importer tests.",
+      "raw_metadata_json": {
+        "fixture": true
+      }
+    },
+    {
+      "title": "Sample YC Lecture",
+      "url": "https://example.com/yc-lecture/",
+      "source_name": "Example University",
+      "author_or_host": "Sam Altman",
+      "source_type": "lecture",
+      "primary_or_secondary": "primary",
+      "transcript_available": false,
+      "topic_tags": "yc; lectures; founders",
+      "relevance_score": 7,
+      "include_in_corpus": "maybe"
+    }
+  ]
+}

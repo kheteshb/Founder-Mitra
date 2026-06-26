@@ -1,0 +1,60 @@
+[Music]
+one of the most important things to
+figure out with AI is how government can
+help play a role with all of this and
+the progress that we expect over the
+next couple of years I makes that I
+think more important and Urgent and this
+seems like uh you know an interesting
+first step to get people from
+uh industry talking with people in
+government who want to figure out how to
+use this technology and regulate it
+given the magnitude of economic change
+at a minimum um how we think
+about the evolution of the social
+contract what that means how people
+like the balance between capital and
+labor just to pick one obvious example
+of many others we could pick um that's
+going to require serious societal debate
+and by the way that this is the main
+reason that I think our strategy of
+incremental deployment iterative
+deployment is so important the fact that
+we put out systems along the way rather
+than go build for 10 years and then drop
+this like incredible AGI on the world
+all at once gives us time to have those
+conversations debate get the input adapt
+all that the shape of jobs will change
+and you know decades in the future who
+knows like I think what those jobs look
+like may be very different than what you
+or I would consider a real job today I
+think policy has works best when it's
+Downstream of the science there's all
+these things that like sound like great
+policy ideas in theory but if the
+technology goes in a super different way
+than how we think it's going to go you
+might need a very different set of
+policy tools to to do it like one idea
+that I find quite compelling is
+something like an iaea for advanced AI
+systems and say if you have one of the
+you know 10 systems in the world world
+that is over this threshold you're going
+to have the equivalent of weapons
+inspectors and we're going to focus the
+international policy on catastrophic
+risk that affects all of us did you have
+an aha moment when you said wow this
+this is going to be bigger than I even
+thought I did it was uh it was when we
+first discovered that scaling language
+models worked so predictably um when we
+started opening eye we kind of knew that
+deep learning seemed to work and it
+seemed to get better with scale
+[Music]

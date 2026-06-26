@@ -1,0 +1,410 @@
+so I would love if you could you touched
+on this but but just describe in a
+little bit more detail how and why you
+felt like you had to move from a
+nonprofit structure to a for-profit
+structure and like whe did was that like
+a light bulb going off or the simple the
+simple thing was we just needed vastly
+more Capital than we thought we could
+attract as not that we thought we tried
+yeah that we were able to attract as a
+nonprofit you know we knew that scaling
+computers was going to be important but
+we still still really underestimated how
+much we need to scale them yeah so does
+that suggest that nobody can do AI as a
+nonprofit in any kind of a meaningful
+way no there there are other things that
+you can do for sure but to be at the
+front of scaling research I think you
+probably can't do that as a nonprofit
+what about his government the government
+could do anything they wanted right
+right well but yes and no so again one
+of the things we try and pick at is that
+there's some things that firms are much
+better at than government so I mean do
+you think the department of energy year
+the Department of Defense could do open
+AI as well as you guys
+do the Apollo program was pretty
+impressive so do you think that could
+possibly be another route I think you
+know in some sense in a well-functioning
+society I think this would be a
+government project yeah but that seems
+to be a big if given that that's not
+happening I think it's better that it
+happens this way and
+happens you know like as a American
+project okay you also then said a couple
+of times
+that that the there's a role for the
+government or you I think you use the
+word Society to play in setting some of
+the guard rails or in directing things
+so that Equity is built in more than a
+role like maybe that's like Society
+should play the role there but how does
+that H like society's not like a thing
+no it's a complex negotiation of a lot
+of different stakeholders but we kind of
+do we know you know we do this we get
+this right over time give me an example
+how do we get it right airplanes are
+really safe Boeing problems aside in
+general airplanes have been remarkably
+safe that happened largely as a result
+of kind of old-fashioned
+regulation
+uh I would say it happened
+because people want to get on an
+airplane and know that they're not going
+to die and Society responds to that
+right well specifically government
+responds airplane manufacturers also if
+they want to keep selling airplanes that
+people want to get on definitely
+governments have a role um the
+scientists and Engineers working on it
+feel a sense of obligation I think it's
+a I think it is a multi-party thing but
+there's a huge role for regulation for
+sure and are you how are you you're
+clearly going to be be a player in this
+game as it unfolds big player i' put
+money on it so how are you thinking
+about it and I compare it a little bit
+having been at HBS when the internet
+happened sort of the folks who were you
+in the when social media and the
+internet were happening were saying no
+government cyberspace wants to be
+free you know keep keep the black
+helicopters out of our business how are
+you thinking about sort of your position
+Visa the
+government I mean I hope I hope it's
+like a real partnership it's been fairly
+constructive so far
+um too
+much regulation clearly slows Innovation
+not enough clearly leads to a whole set
+of other problems everyone agrees I
+think on those two statements and then
+there's just a question of where you
+where you should be on that spectrum and
+do you think there's particular parts of
+the government that I know you're
+working with DHS but doe DOD I mean
+where would you most like to build
+Bridges I mean
+I look it's easy to be too optimistic
+and drink the Kool-Aid too much in this
+but I think this is going to touch like
+all parts of society and th all parts of
+government
+but those are hard things to to build
+for sure and but you know like the
+internet touched all parts of society
+pretty much right and but arguably we
+got some parts of that really wrong I
+was going to say we got a lot of that
+wrong we got some parts right and I
+don't think most people would say undo
+the internet even with all of the
+problems yeah but it's kind of
+interesting watching my
+students a lot of them having grown up
+on social media would like that part of
+the internet to go away sure and there
+will be parts of AI that you will you
+would like to go away but how many of
+your students would push a button and
+like destroy all computers in the entire
+internet oh none
+none um so there will be Parts you don't
+like there'll be Parts your students 10
+years from now don't like either yeah
+but on the
+whole I think it'll be a huge net win
+and so and some of the students asked
+you this but maybe I'll ask you to go a
+little deeper in it if you think about
+from either the societal perspective or
+the commercial perspective what if the
+pieces of AI that you're most excited
+about personally I think greatly
+increasing the rate of scientific
+discovery is what I'm most excited about
+I believe that that is if you zoom all
+the way out that is how the world gets
+sustainably
+better um and I think doing more of that
+is awesome a lot of other areas too I
+think there will be incredible AI tutors
+incredible AI medical advisers but but
+personally speaking I'm so excited for a
+for science yeah in any particular parts
+of science I mean I guess if I had one
+personal thing to pick I would say like
+you know go solve all of physics but uh
+no I'm excited for it everywhere so why
+all of
+physics I I have incredible personal
+curiosity and I also believe that you
+know the more we can understand about
+physics the more we can manipulate the
+universe and I don't know what'll come
+of that but it seems probably important
+to find out so then the obvious question
+what happens to the
+physicists if we TR I was being a little
+factious there if we truly if there's
+truly no problems left in physics at all
+then I I don't I don't know um what I
+suspect is that we answer the current
+questions and find more and harder and
+more interesting
+problems so have you read um this piece
+by John mayard Kane's economic prospects
+for our grandchildren no okay we have to
+I have to send it to you okay it's it's
+brilliant so KES wrote it in in
+1930 and he's talking about what the
+world is going to look like a 100 years
+half you must you must have know I yeah
+because he you know it's this a
+similar set of issues that once you
+solve all the
+problems and he has he comes up with
+sort of a weird answer to it that we're
+just going to make art and and not care
+about money I mean do do do you think
+about those kinds of existential
+questions what happens to the physicist
+what's happens you know everybody has
+been debating this for a long time and
+he was I think sort of writing sort of
+wrong um there is some sense in which
+you could go back to the 1930s and look
+at a lot of people today you would say
+they are just making art and they don't
+care about money they're all fine but
+that's not their experience of it if you
+could look at the people today and go
+forward another hundred years and ask
+them what they think about those people
+of the future Future's jobs we'll say
+you know it's a weird definition of art
+but okay they're making art and none of
+them care about money they have
+unbelievable material abundance and you
+think a little bit harder and say well
+they seem busy and stressed and they
+seem to be getting a great deal of
+satisfaction out of the work they're
+doing and they don't quite call it art
+and you know they still feel like they
+don't have enough and they want more and
+they're still finding new ways to
+compare each other compare with each
+other and you know maybe they're now
+instead of like looking at whether their
+house is bigger or smaller than their
+neighbors they're looking know whether
+they own a nicer Galaxy or less of a
+nice one than their neighbors but I
+think the
+human drives are just going to keep
+going human nature doesn't I don't think
+so doesn't seem to change so one of the
+things I write about in my weird books
+is the um prediction that we're going to
+fall in love with robots which is an
+exaggerated version of what I actually
+do think is true that that we are going
+to embrace AI entities as as emot
+companions what's what's your sense I
+mean are you are you a fan of the kind
+of Singularity type Vision where there
+is this merging and we start to build
+emotional connections with with with
+things that are created rather than born
+yeah I suspect that entertainment in the
+future will look quite different and
+maybe it does you know maybe a lot of
+the time spent
+watching TV or playing video games today
+is replaced bed with an interactive
+experience with
+AIS and we probably do derive some
+version of companionship from that but
+for most of us I think the premium
+on you know the real human
+authentic version of it goes up not down
+in that kind of a world so I'm sure
+we'll be talking to AIS a lot and I'm
+sure it'll be a fantastic entertaining
+world but I would bet that there's
+something deep about human nature where
+just the knowledge that it's another
+real person or not really matters
+although
+sometimes you know I I talk to some of
+the people I care about the most
+entirely through txt cuz we in the same
+city so I might not know if they were
+being replaced or I might be fine with
+that if they were dead well that's the
+question if you knew it was not a real
+person behind it would you feel any
+different right and I would posit that
+you would yeah we're going to find out
+right we're going to find out but I
+think you will okay all right so we
+should make a bet on it and you know I
+would be happy to see 100 years from now
+i' give you nice odds okay so I want to
+go back to one other one other piece of
+that you raised in in your talk earlier
+you the one of the kids asked the
+question about um Equity yeah and and
+and you had a very nice answer that
+which I agree with that that this the
+technology is probably going to drive to
+equity but it's going to need some
+nudging what kind of nudging do you have
+in
+mind well first of all I think it may
+not need any nudging at all sometimes
+technology doesn't
+um and I also think that knowing the
+right kind of
+nudging academically is hard to do you
+kind of have to do it experientially
+like I'm sure all of my ideas right now
+are totally wrong um I think I think a
+tight feedback loop and watching where
+the problems are being created fixing
+those finding the new problems that's
+kind of how I believe we'll have to do
+the nudging although it's hard right I
+mean like I I just came back from
+Denmark you can see doing that in a
+country like Denmark small they have
+really good data like the U we you know
+us takes 30 years to pass any kind of
+regulations so how do you how do you
+think about that nudging I mean I hope
+the companies will do it okay okay I
+think yeah if you're if you're relying
+on us regulation that would be but you
+have I actually taught your piece last
+night two nights ago the Moors law for
+everything I haven't read that in a
+while tell how it hold up no I think
+it's quite that it I thought was very
+interesting you know because you're
+talking about changes in the taxation
+system yeah which are not particularly
+far-fetched I mean they're doable
+they're doable in the current political
+situation it's a different question but
+you know basically talking about you
+know attacks on land and and uh and
+Technology basically yeah companies I I
+mean I like it have would you still oh I
+still think that's right for sure I just
+I don't remember all uh no I think that
+I think that in a world of AI um taxing
+income and corporate profits primarily
+is not quite right
+yeah like we do need to switch to a tax
+on Capital somehow it seems to me yeah
+yeah no I I think that's I mean I think
+it's just a really interesting idea that
+hasn't gotten sufficient track because
+it's different than a Ubi I mean it's
+connected in some ways but it's
+different if you had one
+wish for AI what would it
+be love
+Humanity can you build that in I think
+so like how do you try one of the things
+that has worked surprisingly well is the
+ability to align an AI system to behave
+in a particular way and so if we can
+articulate what that means
+in a bunch of different cases then I
+yeah I think we can get the system to
+act that way okay do you think open AI
+can and should like have the power to
+make its own rules like should why
+should we trust you you should I don't
+think you should okay I don't think we
+do I don't think we will I don't think
+we should yeah so I'm not by the way
+that does not necessarily mean that the
+right thing to do is to hand it over to
+like a government Bureau either one of
+the the directional kind of thing that I
+think is interesting is you could
+imagine one of these systems chatting
+with all of its users saying explain to
+me your value system and then I'm going
+to collectively align across that I am a
+believer that the users of Technology
+the people impacted by it the most
+deserve the loudest say in its
+governance so you could do something
+like that I mean is that feasible
+especially again given the vast sums of
+money totally feasible again I think
+that's a new thing that is enabled by
+this technology that just wasn't
+possible before okay so is that
+something like what anthropic is pushing
+towards I don't know what they're doing
+I'm not I'm not sure no because I mean
+they had this sort of it seemed a little
+a little naive the idea of you know
+we're going to put our design principles
+out there for kind of
+crowdsourcing what I was think I mean I
+think it's very good to say here's how
+we're making these trade-offs of what a
+system will do and not do but what I was
+saying what I meant more is um I I I I'm
+interested in the thought experiment of
+an AI chats with you for a couple of
+hours about your value system and does
+that with me and with everybody else and
+then says okay I can't make everybody
+happy all the time so it's essentially
+sort of using AI to come up with a
+consensus well using AI to talk to
+everybody to understand the consensus at
+a deep level of billions of people okay
+which we can't do without AI probably
+okay but it would it would just be
+interesting um to line up something like
+that against kind of the foundation
+Founding documents of this country yeah
+which are explicitly For Better or Worse
+against majority rule now what you're
+describing is different but it gets
+foundational pretty quickly well but it
+is fundamentally about democracy with
+some power checks on it yeah yeah you'd
+have to think about what those look for
+sure yeah so if if the consensus is that
+it's bad AI you know that that it's
+evil sort of how do you come up with the
+checks well I think that should be part
+of like what people should vote on for
+the governance structure yeah yeah
+awesome thank you thank you you've got
+to go be pitched all right thank you so
+much

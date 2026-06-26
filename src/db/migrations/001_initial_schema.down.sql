@@ -1,0 +1,10 @@
+drop table if exists decisions cascade;
+drop table if exists commitments cascade;
+drop table if exists messages cascade;
+drop table if exists conversations cascade;
+drop table if exists user_memory cascade;
+drop table if exists persona_files cascade;
+drop table if exists document_chunks cascade;
+drop table if exists source_documents cascade;
+drop table if exists sources cascade;
+drop function if exists set_updated_at();

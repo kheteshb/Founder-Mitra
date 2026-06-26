@@ -1,0 +1,48 @@
+we show you where people are what
+they're doing and what cool places are
+around you the orange pin up there is
+where I am right now and the blue pins
+represent my friends we make Serendipity
+happen it's amazing how often you at a
+restaurant a couple of blocks away from
+a friend or stuck in an airport with an
+old classmate and don't know about it
+we'll show you that this is the best
+version of loop that we have ever made
+uh and by far the best device we've ever
+had the opportunity to work with we've
+developed for nearly every mobile
+platform out there this one is the best
+and the most power
+so James is navigating the map just like
+you'd expect by pinching and dragging
+and tapping and we can see that there
+are some friends down south a friend of
+mine is driving across the Golden Gate
+Bridge um and here are some friends that
+are very nearby us right now we can tap
+the map a few times to zoom in uh and as
+we zoom in we see that there's one
+friend very very close so we can tap on
+that uh Dot and it's Aaron Easter and
+she's only a few blocks away and so we
+can see what she's been doing today this
+is called her journal photos she's taken
+text she's entered all of this tied to
+places and sharable with any other
+service she'd like and the thing in blue
+is a comment that her friend has left
+earlier today so we can tap on that top
+entry that says back at the cutest
+little cafe uh and we can tap on it
+again and that photo will enlarge so
+that does actually look pretty cool and
+I don't have lunch plans today so we'll
+see if she's free so we can go back I
+could call her or I could text her we
+integrate with the native iPhone apis
+but I'll leave a comment uh and I'll say
+free for
+lunch if she is free then I can get
+directions to her in one click and one
+line of code

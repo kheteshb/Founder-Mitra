@@ -1,0 +1,3 @@
+-- Intentionally no-op.
+-- This migration only makes the sources table compatible with the current
+-- Sama source-storage contract. Rolling it back would drop useful source data.

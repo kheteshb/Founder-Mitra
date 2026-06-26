@@ -1,0 +1,21 @@
+{
+  "conversation_id": "30000000-0000-4000-8000-000000000123",
+  "messages": [
+    {
+      "role": "user",
+      "content": "Cosmic Q is now focused on a founder operating system for AI-native solo founders."
+    },
+    {
+      "role": "assistant",
+      "content": "That sounds like a clearer wedge. Keep it tied to repeated founder pain."
+    },
+    {
+      "role": "user",
+      "content": "I commit to interviewing five founders by Friday. I also notice I keep avoiding positioning decisions."
+    },
+    {
+      "role": "user",
+      "content": "Also I like coffee today."
+    }
+  ]
+}

@@ -1,0 +1,353 @@
+Sam great to have you back on Bloomberg
+in a while for first interview in a very
+long time so I want to start with open
+AI because open AI was founded in part
+out of a fear that artificial general
+intelligence or sort of superhuman
+intelligence shouldn't be in the hands
+of any one company and was perhaps
+coming faster than we think is it really
+just right around the corner
+or is it farther off than perhaps even
+you thought it was well I think it's a
+question of time frames like I viewed
+the next few decades for this sort of
+most important technological milestone
+in human history I view that is right
+around the corner and so the debate of
+is it ten years or a hundred years I
+don't think that matters too much given
+the magnitude of what's happening like
+it's coming soon enough and it's a big
+enough deal that I think we need to
+think right now about how we want this
+deployed how everyone gets the benefit
+from it how we're going to govern it how
+we're gonna make it safe and sort of
+good for Humanity do you think that a I
+will share our values we have a team
+working on that right now so how we
+impart human values which are difficult
+to encode in math right it's like how do
+we teach a system our collective human
+values and I will say I'm more
+optimistic now than I was before that we
+will be able to accomplish that goal
+well and do we even want AI to share our
+values because you know there are many
+inequities that exist in society that we
+may not want to be replicated in AI one
+of my hopes for AI is that it will take
+it'll help us be our best it'll help us
+like amplify our best and stop our worst
+impulses so I think we have a lot of
+known psychological flaws we get deep
+inequities in the world and I think that
+AI is going to be a way where we can
+decide what's good and make sure the AI
+honors that and keeps that and that
+fundamental because there's a lot of
+good in us as well and the injustice is
+I think we'll be able to address Elon
+Musk who founded this with you who has
+been concerned about these sort of
+apocalyptic possible future of AI how
+realistic is that apocalypse um I think
+it's always hard to say like when you
+have any incredibly powerful new
+technology here's exactly what's going
+to go I will say that I am personally
+optimistic we are going to get to the
+good future but I
+that's gonna require incredibly hard
+work from very talented people that
+needs to start now so how big a risk is
+it that that work doesn't happen or that
+AI gets off track or that AI supersedes
+human intelligence and then has a - one
+thing that a lot of people worry about
+is that you know some kid in a garage is
+going to invent a high by him or herself
+and I don't and then and then misuse it
+or not think through all the safety
+issues and one thing that I've become
+more confident about is that that's not
+going to happen and the reason is that
+this requires truly massive compute
+resources you know giant data centers
+custom build chips and so I think there
+will be will know all the projects in
+the world working on it some of the
+government some will be private it's
+only like us but my hope is that as we
+get closer and closer those projects
+will come together and make sure that
+we're thinking about the safety and the
+control issues
+in looking towards the future there's
+some concern that artificial
+intelligence research and development I
+said a walk and that we need a radically
+different approach to achieve the
+breakthroughs that we were hoping for
+would you agree with not at all I think
+if you look at the landmark result in
+the field each year for the past day
+four years it's incredibly more
+impressive every year you know it wasn't
+that long ago we couldn't even beat go
+with AI and now we can be incredibly
+sophisticated video games with hundreds
+of thousands of actions taken with
+thousands of options or the each step
+and we have made algorithmic progress
+each year we've also made incredible
+Hardware progress you know every year we
+can use ten times more compute power per
+deep learning model the rate of progress
+is incredible and that's gonna continue
+so
+you recently had a team of bots yes play
+against some of the best human players
+and dota 2 but the humans still won is
+that a setback no I don't believe
+they'll win for much longer and you know
+this is how it works like every month we
+get better and better and that's just
+the rate of I think basically every two
+weeks our bot has like a 90 percent win
+rate against the bots from two weeks ago
+so the rate of improvement there is just
+unbelievable so what's under hyped and
+there's a question about AI
+well I think people talk about sort of
+self-driving trucks and the impact
+that's going to have on jobs and that's
+true but what they don't talk about is
+all of the white-collar work that AI is
+going to do my belief is that all
+repetitive human work that doesn't
+require the deep emotional connection
+between two people that will all be done
+in the next couple of decades better
+cheaper faster by AI and that is somehow
+left out of the conversation it's always
+about factory robots and self-driving
+cars
+what's overhyped the killer robots thing
+gets overdone you know robots are gonna
+eat all our jobs or kill us some robots
+will eat some jobs and some robots will
+kill humans we've already seen that with
+self-driving cars but when you look at
+the trend of the whole I think it's
+gonna be incredibly positive for
+Humanity but you do believe that AI can
+supersede human intelligence
+I believe it absolutely will there's a
+big debate about timeframes but I
+believe that I think it takes like
+unique human arrogance to believe that
+AI cannot supersede humans but what
+about that scares you someone you think
+that's right like you know what does it
+mean to build something that is more
+capable than ourselves like what does
+that say about our humanity
+what's that world gonna look like what's
+our place in that world how is that
+gonna be equitably shared how do we make
+sure that it's not like a handful of
+people in San Francisco making decisions
+and reaping all the benefits like I
+think we have an opportunity that comes
+along
+only every couple of centuries to redo
+the socio-economic contract and how we
+include everybody in that and make
+everybody a winner and how we don't
+destroy ourselves in the process is a
+huge question you've you know shared
+some controversial thoughts about
+universal basic income how is the work
+you're seeing in AI impacting your view
+of social inequality well one is that I
+think the social inequality we have
+today is nothing compared to what we
+could have if we don't address it
+because AI will just be such a powerful
+lever to is that I think we do have an
+opportunity as we rewrite this social
+to think about how we can get towards a
+more equal world we'll never get all the
+way there of course and you know human
+flaws run deep but I think we do get
+we're gonna have an opportunity to push
+the reset button and think about the
+world we want and I think universal
+basic income is one part of that but you
+know how we give like I don't know what
+to call it Universal basic meaning we'll
+have plenty of resources for everyone
+but then how do we make everyone happy
+and fulfilled and find their purpose you
+know we get to find out you're still
+spending half your time at Y Combinator
+what trends are you seeing whether when
+it comes to you know the value of
+startups that are being created the
+valuation of the startups that are being
+created and whether it's worth it you
+know I made this like public bet three
+years ago four years ago something like
+that when everyone was saying there was
+a bubble and it's I think is I just
+looked at it recently it's looking
+pretty good and at the time everyone was
+like this is ridiculous you're gonna
+lose the bet by far but and everyone was
+saying there was a bubble so I suspected
+there wasn't now most people aren't
+saying there's a bubble and so I'm of
+course nervous it is everyone's now
+operating back to operating mode where
+like everything's great everything's
+gonna keep going up so I'm much more
+nervous than I was when I made that post
+I think it was like three and a half
+years ago I try not to get too focused
+on bubbles because I try to keep this
+multi-decade view and you know I want to
+invest in shares that we're gonna hold
+through multiple bust and multiple
+bubbles over the decades of compounding
+it takes to create a super valuable
+company however when you look around at
+the moment sure plenty of stuff seems
+out of whack but on the timeframe that I
+think about I just I don't care that
+much in terms of trends one trend that
+we're seeing that's I think affecting
+all startups now at least in the Bay
+Area is the competition for talent with
+the tech hyper caps is very difficult so
+you know when you have Google or
+Facebook finding the best engineers and
+putting these incredibly large
+compensation packages in front of them
+how you as a start-up are
+attract enough talent concentrate enough
+talent your team to win it's become a
+very hard question in fact that's become
+one of the first questions I ask
+startups like what's your approach to
+this right are you gonna hire less
+people are you gonna give them a huge
+amount of equity is the mission so
+important they're gonna join anyway
+and it is astonishing how many people
+don't have an answer to that question so
+how do they compete oh it's always
+different like any of those things I
+just said are one approach yeah but the
+problem is that most people seem to have
+not thought about it at all
+so just to put a fine point on it you
+try not to think about whether or not
+we're in a bubble what you think we
+could be in a bubble right now I mean I
+think we are I think some valuations are
+too high think some are too low I think
+that if interest rates go up a lot I
+think that probably has some ripple
+effect I hope on equity valuations but I
+think the like I think it's like not
+that binary of a question it feels more
+likely to be true than it was in 2015
+but again like there's still a lot of
+startups that I put a lot of money into
+it current valuation so try not to I'm
+not smart enough to figure that out
+speaking of values you recently
+suspended your role on the board of the
+Saudi future city why did you decide to
+do that um I don't have a lot more about
+it to say than I did before but I don't
+I feel way out of my area of expertise
+from what I can see I have a lot of
+questions and I'd like to wait for those
+to be answered hopefully very soon
+before deciding about my keen
+involvement in the board in general I
+believe you should always wait for the
+data to make any sort of decision any
+sort of comment but this case seemed to
+be exceptional we seem to be entering a
+prolonged period of tech hating after
+coming out of a period of tech adulation
+oh praise and there's a lot of angst and
+anger towards Facebook and Google about
+privacy about trust does that last
+and is does that materially damage these
+companies I don't know I I feel this is
+also well outside of my area of
+expertise I generally believe you can
+you should believe people when they're
+upset but not always about why because I
+think it's hard to articulate like
+exactly why I won't peek
+tech companies and like I have my own
+reasons things I'm upset about and I'm
+sure you have your own and I'm sure
+they're very different from other people
+that live in different contexts than we
+do I think fundamentally these companies
+still do add a lot of value to a lot of
+people's lives and people love that and
+I think they're being pretty responsive
+to changes and I think you know like
+everyone wants to do better I
+fundamentally believe that I don't I
+don't believe the trope that these are
+like companies that are selling
+motivated by profit and they don't care
+about their users and they don't care
+about doing good for the world
+I think they fundamentally do and I
+think they're trying to adapt and I
+think they will but I think I think it's
+like a deeply American value to be
+suspicious of huge concentrated power
+and wealth and so I think we're seeing
+that that's good you see the next
+generation of companies that are trying
+to disrupt Facebook and Google do you
+think they can be disrupted in part as a
+result of this and not as a result of
+this I just think you can always disrupt
+like there are at any given moment in
+history that giant companies seem
+unassailable and yet they always there's
+always new generation they the next
+Facebook in Google will not look like
+Facebook and Google in the same way that
+Facebook and Google didn't look like
+Intel and Microsoft but they will come
+and they will and and and you know I
+don't know what they'll be you don't
+know what they'll be but they will be
+something and they'll be huge and
+they'll be new and they'll be great and
+like that's what drives our system
+forward and that's why our quality of
+life gets better every decade I will say
+one thing about the new generation of
+companies that I've noticed is that they
+are more thoughtful at the beginning
+about the impact that their companies
+will have if they're wildly successful
+on the world in people's lives then I
+think the companies from 10 or 15 years
+ago were and I think that's part of
+growing up in this kind of environment
+yeah I'm happy about that

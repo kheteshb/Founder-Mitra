@@ -1,0 +1,16 @@
+[
+  {
+    "title": "",
+    "url": "https://example.com/missing-title"
+  },
+  {
+    "title": "Invalid URL Source",
+    "url": "not a url"
+  },
+  {
+    "title": "Invalid Score Source",
+    "url": "https://example.com/invalid-score",
+    "relevance_score": 11,
+    "include_in_corpus": "later"
+  }
+]

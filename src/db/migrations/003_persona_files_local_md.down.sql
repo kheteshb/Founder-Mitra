@@ -1,0 +1,1 @@
+-- Intentionally no-op: local persona markdown columns may contain imported data.

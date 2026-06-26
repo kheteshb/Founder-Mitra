@@ -1,0 +1,1424 @@
+Good afternoon, everyone, and welcome to
+the OpenAI forum. I'm Chris Nicholson,
+and I'm glad to be here with all of you
+today.
+The forum is a place for serious
+conversation about how AI is being used
+in the world, what we're learning from
+that, and how more people can help shape
+its trajectory.
+Today's conversation focuses on one of
+the biggest questions in technology,
+what it will mean as AI systems grow
+dramatically more capable, and how we
+should think about their implications
+for science, work, our life together,
+and governance.
+To discuss that, I'm joined by Sam
+Altman, co-founder and CEO of OpenAI,
+Josh Achiam,
+OpenAI's chief futurist, and Adrien
+Aoun,
+a long-time researcher here. So, let's
+get started.
+Sam,
+the blueprint we released this morning
+talks a lot about superintelligence. Um
+a big question on my mind is,
+why are we doing that now, and what are
+some things that you can see from the
+inside that you wish everybody knew?
+The The biggest reason is simply that
+the rate of progress is continuing to
+accelerate, and we believe we are very
+close now.
+And this won't be a one-time thing. This
+will be a
+you know,
+over the next few years to powerful
+models that will impact the world in
+important ways. The researchers that are
+working on these models that did and
+I think an incredible job with this set
+of ideas, and these are meant to be
+early ideas to start a discussion.
+You know, I'm sure we'll get to much
+better ideas as the world debates all of
+these.
+Are staring down the models that are
+coming, the pipeline in front of us,
+and
+you know, we may be wrong. We may hit
+some wall. We We are imperfect, but our
+But given what we see,
+we expect to be in a world of extremely
+capable models quite soon, and then for
+the the ramp of the capability to
+continue to increase. I think this will
+have huge impact on the economy, on the
+way we live, on what we can do. And
+one thing I've observed from watching
+the world go through some number of
+transitions is that the more time the
+the public, our leaders, the political
+system has to debate ideas before you
+really have to make a decision, the more
+likely you are to make a good decision.
+So, starting this now, given what we see
+coming, so that as this becomes
+a very large issue of public debate, I
+think it's important. For sure. Um and
+speaking of debate, we brought in a lot
+of researchers in during very early in
+this process. I think it was a
+maybe a unique exercise here in how many
+researchers were working
+with the folks who also think about
+policy a lot.
+It's closely tied. What was that like
+for you and for the research group as a
+whole?
+Yeah, you know, I think it was Well, it
+was a very interesting experience. Like
+it was my first time
+working like actively on a on a policy
+doc. I think it was a little bit like
+humbling in some cases, you know, uh
+uh sometimes
+as researchers, we can have these
+abstract ideas of oh, we should really
+be thinking about the economic impact of
+this or or about like policy for for
+safety, but you know, it's it's one
+thing to think about this and another
+thing to like actually put, you know,
+pen to paper and um
+and think of concrete
+uh policy ideas that are going to be
+debated by by your your peer
+uh your your peer researchers. Um so, it
+was an interesting experience for me.
+Um I I hope there was
+uh you know, very helpful for the final
+product uh that we had the researchers
+involved so early and so and so deeply
+like for for something like this, uh
+especially since it's so
+forward-looking.
+Uh
+you kind of need to to Sam's point, like
+you need people who are um
+who are dealing with this technology
+every day, who know how to build it,
+know how the safety stack works, and
+also are seeing like
+the speed of progress. Um and one thing
+that, you know, that I remember as part
+of this process in the in the past few
+months that we were were working on it,
+like
+a lot of researchers went through a a
+transition uh
+from, you know, writing most of their
+own code to having AI most write most of
+their code. And I think that I think to
+some extent led them to bring a lot of
+the urgency of like
+this technology is is real and
+important, moving fast in a way that
+maybe
+um
+not everyone can can see. Uh and and
+that's part of also kind of your your
+earlier question about why now, like
+because we are seeing uh this urgency.
+Can I tell a quick story that reminds me
+of? Um
+There was
+a night
+in
+I guess it would've been
+late January, early February of 2020
+when uh the OpenAI researchers kind of
+got obsessed with COVID before the rest
+of the world did. And we were talking
+about it all the time, and we were
+watching the numbers every day, and we
+were like, "This is going to happen."
+Yeah. And, you know, we were like making
+plans to go
+uh
+work from home, and there was this like
+some article that came out like mocking
+us because they're like these crazy
+people at OpenAI. We had put like some
+copper or something on some of the door
+handles because people I remember that.
+You remember that?
+And some journalist wrote about this,
+and there's all all these things going
+on. And I
+And you know, we we kind of like
+made our plans, and we assumed a
+shutdown was going to happen. We were
+like, "There's this thing coming. The
+world's not paying attention." And for
+whatever reason, uh something about like
+working on exponential makes you
+understand these things better. So, I
+think we were like a group of people
+that were primed to do it. Um
+And then there was this one night. It
+was like a very cold night. I lived in
+the Mission at the time. And I was like,
+"I'm about to get locked in my house for
+a while, and I'm going to go for a walk.
+I want to one more time I want to like,
+you know go for a walk cuz who knows
+what what's going to happen.
+And I went through this long walk
+through the city, hours, cold cold
+night. And I was like watching people,
+you know, breathing in each other's
+faces in restaurants and bars through
+the windows. And I was like wearing my
+mask looking all looking crazy. And
+there was one other dude out wearing a
+mask and kind of we nodded each other.
+And that was But other than that it was
+just like
+life felt totally normal.
+I have not felt that so acutely as I do
+again in this moment. Yeah. Um where
+it's like
+there is this crazy change. The change
+has already happened. Like the models
+have already hit some level. Society has
+not digested them yet. Yeah. We feel
+like we see it clearly. We are trying to
+tell the world that it's
+going to happen. It is hard to get this
+across. But it feels like that night in
+the very beginning of COVID walking
+through the streets again. That's really
+interesting. And And you've talked a bit
+about the upsides to unlock and a lot
+about science as a means to do that. Um
+so So if we're going to like contrast
+this with COVID, what are some of the
+hugely positive things in the pipeline
+for us?
+I will answer that. I think the
+positives are so positive we should talk
+more about the other things that we're
+thinking about here. But like it it you
+mentioned science. If we can really go
+make a
+decades worth of scientific progress in
+a year, if we can go cure a ton of
+diseases, if we can come up with
+personalized medicine for people, find
+new materials to sort of make cheap
+safe energy. Uh
+there's
+if we can make it such that anybody who
+can come up with an idea for a startup
+can have the AI implement it, write the
+piece of software they want,
+uh you know, have a custom video game
+that's like the most fun for you to
+play. Uh
+this stuff is all wonderful. Now,
+you know, part of the reason for putting
+this out with urgency is there are going
+to there are a lot of things coming that
+we'll need to mitigate.
+I assume we'll figure it out. I I'm
+always an optimistic person by nature.
+But also
+the benefits of this this
+has change the
+option space in front of us and what we
+can do that one of
+my first reaction to reading the
+blueprint after the researchers wrote it
+was like it is awesome but also a little
+crazy that we can credibly be talking
+about these kinds of things.
+Um so we do have like
+if
+the AI is as good as we think Yeah.
+and all these wonderful things happen,
+we also have an incredible new tool at
+our disposal to help us mitigate the
+potential downsides. Yeah. A tool for
+everyone. Uh Josh, I'd like to ask you
+um
+so I I think we've talked about this as
+social infrastructure that changes the
+way people work and learn and
+participate in society. Um what
+what responsibilities do we have and do
+institutions have to help society get
+ready for that and how how do you think
+about it?
+Yeah. Um you know, one of the things
+that I think about here, this does kind
+of come back to the broad benefits for
+everyone thing.
+Uh for a long time in society, we've had
+this great aspiration that everyone
+could have, you know, food, shelter,
+electricity,
+uh health care and we've we've always
+wanted
+to see there be some kind of
+new step in the direction of providing
+these sorts of things for everyone so
+that everyone can focus on the things
+that are most important in their lives.
+Um and we've often been told over and
+over again like, you know, actually we
+can't have that, it's too expensive.
+There's no way to pay for it. Um
+like it's it's nice but it would be too
+burdensome to society to do all of that.
+And I think what AI and
+superintelligence will unlock is the
+freedom to do all of it at a much lower
+cost than has ever been possible. And
+correspondingly for the folks of us who
+are sort of the stewards of the
+technology, we have a special
+responsibility to make sure that we
+actually do fully realize those benefits
+and be a part of building policies and
+systems that help working people, middle
+class people, people in low-income
+countries, really make sure that it
+benefits everyone and not just the very
+wealthy. So, I'm those are the things
+that I think of as key responsibilities
+here, and I'm very excited about it.
+Plus, the downside risks are also quite
+serious, and there are systemic shocks
+that could happen. We have to prepare.
+We have to be thoughtful. We have to be
+honest about them. Yeah. Yeah, so that
+sounds like a resilience question. Um
+and and when I
+look at the document and and speak with
+you folks, it sounds like you think of
+resilience in layers, right? There's um
+kind of and and a lot of it is not
+before the AI goes out, but it's also
+after the AI goes out in terms of um our
+responses to AI and how people are are
+prepared for it. I'd actually like to
+ask each of you how you think about
+resilience. Um Adrian, why don't we
+start with you?
+Yeah. You know, I I think maybe you want
+one distinction
+that I would draw with uh
+you know, classically we've thought
+about about safety and about making sure
+that we that we run, you know, safety
+evals, that we red team our models,
+um that we implement mitigations. And I
+think like that's, you know, to your
+point of resilience is a layer. This is
+like a very important layer that we
+should, you know, still keep doing and
+keep expanding, but um
+at the same time uh
+you want society to
+uh be prepared for the possibility that
+well, maybe there will be some actors
+who do less safety testing, and like
+what what happens what happens then? How
+society resilient to risks from AIs uh
+in these cases?
+Um maybe there will be
+uh incidents in spite of our safety
+testing or near misses uh in the
+in the
+uh blueprint, we talk, for instance,
+about um incident reporting that's
+modeled a little bit of after um
+how the uh aviation industry
+uh does things when whenever there's
+kind of like a near miss or any
+incidents, like however minor, that kind
+of like gets reported to um to a
+database so that, you know, all the
+companies can kind of know, okay, well,
+this is a risk and perhaps uh you know,
+here are uh mitigations that they could
+implement. And so, there's a lot of
+things that could happen at a
+society-wide uh
+level.
+Um another thing would be um
+you know, defending against uh
+against risks. Uh
+we're talking about models that they can
+code um
+a lot better in now. Uh that also
+implies
+uh cyber capabilities. Like, could they
+help uh bad actors uh run cyber attacks?
+Uh and
+I think part of resilience is ensuring
+that we uh
+that we make our software systems
+uh more secure uh and use AI to do these
+things. So, so again, there is as you
+said, all these layers. So, that's kind
+of how I take the the resilience
+question. Sam, before the show we were
+talking about how prosperity can be
+emergent when everybody has access to
+AI. Also strikes me that resilience can
+be emergent. How How do you think about
+it?
+Yeah, I
+I think our original AI safety thinking,
+and the field in general, like I'll call
+it classical AI safety thinking, was
+that there are going to be a very tiny
+number of AIs in the world. The only
+thing that matters is making sure those
+AIs do the right thing, and then as long
+as you align them and they don't do
+unsafe things, the world will be okay.
+I think the picture now is
+actually more stable, but more complex,
+and there are going to be many AIs in
+the world. Uh and the
+it will not
+be enough to just say like, you know,
+this one company is going to make sure
+the AI never does something it shouldn't
+do. Um but there will need to be an
+emergent response across society. Uh
+you know,
+Andrew talked a little bit about some of
+this, but if we just take a few examples
+of threats that we expect to be coming.
+Um cybersecurity is definitely going to
+become a huge issue. AI will be
+incredibly good at finding
+vulnerabilities in software, and I think
+the world will find that their software
+is much more brittle and much less
+secure than we thought. And you know,
+humans just have limited
+capacity to find the exploits. Um,
+it is not enough to say that, you know,
+one or two or three model providers are
+just going to make sure that their
+systems won't do this because code is
+like, you know, the same thing that
+code is very useful to be good at, and
+being good at writing code can also help
+find security problems. And even if all
+of us somehow could prevent our models
+from ever being used for this, there
+will be open-source models coming soon
+that are that are good at code and thus
+good at security exploits. So, what has
+to happen is
+the world has to use these models, and
+there can be, you know, differential
+access. You can give it to good known
+trusted defenders first. We have a
+program for that. Other companies will
+do similar things. Um,
+and you have to empower the companies
+that defend software because there will
+be some power plant that no one has to
+the software for 20 years, and no one
+can patch it, and there's a big problem
+with it, and you have to do something
+about that. Um, but
+a resilience approach here is, okay,
+there's this new thing in the world.
+There's AI that is really good at
+exploiting computer systems. Um, let's
+use AI to defend it, and that is not a
+one-company thing. That's going to
+require this huge effort. Um,
+if we go a little bit further, I I think
+there will be a uh
+bio version of this where,
+you know, classically people have said,
+well, we're just going to restrict our
+models from being able to develop
+pathogens. Someone at some point is
+going to use some model to develop a
+pathogen.
+And the world needs defense shields
+against that, detection systems, rapid
+response treatments, a whole bunch of
+other things.
+And this is not
+this doesn't get us off the hook in any
+way of aligning our systems and building
+safe systems. We still have to do that.
+Like, we get a time advantage there as
+long as we stay at the frontier.
+But, we do need the world to like do its
+thing, society to have this emergent
+magic and build these layers of
+defensive shields. Um there are many
+threats besides those two, but that's
+enough given we have short time. For
+sure. Um
+Josh, you have shared some interesting
+thoughts with me about how each huge
+technological shift has produced new
+institutions and new democratic
+mechanisms.
+>> Mhm. And also you've uh been thinking a
+lot about new institutions that might
+emerge now. Um how are you
+What are What are your kind of
+What are your most exciting ideas and
+what what do you really like to think
+about in terms of the collective
+response to superintelligence? Yeah,
+certainly. Um so so one thing I'll say
+first on the subject of resilience just
+as grounding, a lot of the problems that
+we're concerned about AI creating new
+externalities for are problems and
+vulnerabilities that exist in the world
+regardless of whether AI is present and
+AI just increases the urgency of action.
+But coming back to COVID, we found back
+then that everyone had a much deeper
+dependency on the functioning of supply
+chains than most people were previously
+conscious of.
+Um supply chains are super important,
+supply chains for food, for goods, for
+for everything that sustains
+civilization. Um and also of course
+uh
+you know, for for other types of
+vulnerabilities like democracy. We've
+been debating for years how um there are
+real risks when people are influencing
+society sort of inappropriately.
+And we're we're worried that AI is going
+to make these things potentially easier
+to attack in the near term because there
+will be tools at people's disposal that
+they haven't had before. Um I'm excited
+about the possibility that we can build
+new institutions and state capacities to
+use AI to rectify some of these
+vulnerabilities. Um we can
+systematically identify them with AI in
+ways we couldn't in the past. We can
+systematically close them in ways we
+couldn't in the past and we can use AI
+to scale up efforts to combat certain
+types of issues
+uh in in ways where we can potentially
+make it too expensive for attackers to
+really do something. So,
+uh you know, on on cyber and bio, I am
+optimistic that maybe we can build an
+ecosystem of defenders that all together
+can make it so expensive for attackers
+to try to, you know, run a cyber attack
+that they there just won't be that much
+of an incentive to do it. And if we can
+fully implement the the bio resilient
+side of things, um not just for
+pathogens that might impact humans, but
+uh especially for the food supply chain.
+This is one where I have like a hobby
+horse on this and I'm going to talk
+about it every chance I get. I think
+people under attend the food supply
+chain bio risks. Um but we can use AI to
+make that resilient at scale in a way
+that today is cost prohibitive. Um so,
+I'm very excited about, you know, the
+things we can build there.
+>> Yeah. Neat. Um
+one more question.
+When we talk about kind of the
+individual transition for many people,
+um
+what work looks like, where value shifts
+to. I know you've been thinking about
+that a lot. Um
+how how what do you see happening as
+folks kind of transition to other ways
+of creating value in an AI economy?
+Oh. Oh, goodness. That's very broad. Um
+I think people will have
+a lot more
+uh opportunity to exercise agency. Um
+you know, if you can
+uh start a new business and have a team
+of AIs that handle all of the functions
+of putting the business together that
+you have no expertise in yourself. Um
+you can get something off the ground an
+awful lot easier. And so, you know,
+there there are a lot of ways that the
+economy just fundamentally changes when
+you get people access and tools to help
+them do more things than they could have
+before. Yeah, for sure. Um
+Sam, similar question. You have so much
+experience with startups,
+running them, managing Y Combinator, or
+just being in the ecosystem for so long.
+What um how do you see startups changing
+and like our potential to realize new
+ideas changing with AI? I'm obsessed
+with trying to explore this space. I
+don't know exactly what it's going to
+look like, but I this idea of one person
+or a very small team being able to
+create an entire startup
+as Josh was talking about pretty
+quickly.
+Um
+all my instincts are there's something
+deep and important to figure out here.
+Every time
+in our industry that the
+friction, cost, whatever you want to
+call it of starting the startup has come
+down a lot.
+Amazing new things have happened. Um you
+know, I remember the transition The one
+of these transitions that I was doing uh
+a startup during
+uh was when like basically AWS came out
+and all of a sudden there was like an
+idea of a cloud and a small startup
+didn't have to go do all the crazy
+things you used to have to do.
+>> Manage his racks in the closet. Yeah.
+>> And that was like an amazing change to
+what you could do as a small startup
+with a few people. This one that's
+coming is much bigger and there have
+been several in between. But uh
+I really want to find out what it looks
+like when a startup is
+you know, two or three people and a ton
+of GPUs and you can just
+>> Yeah. you can really democratize who can
+start a startup.
+>> Yeah. Yeah. Yeah, it's that
+democratization aspect and it gets down
+to the widespread availability of AI. Um
+how do you What's What's the best frame
+for thinking about bringing more people
+in, democratizing AI access?
+I think when people talk about
+democratization of AI, they they mean
+two different things. One is share the
+access
+and making sure that everybody gets to
+use sufficient AI to
+improve their own lives, build things
+for other people, all that. And the
+other is a sort of a voice in where it's
+all going to go.
+Uh I think both are very important. Um
+part of why we do things like this
+blueprint are
+if we're not debating the issues as a
+society, also part of the reason we
+actually released products in the first
+place. People don't have a feel for this
+if we're not talking about this. Um that
+is kind of a prerequisite to people
+being able to have input, um, but it's
+not enough. You also have to have a way
+that people's input that we listen and
+the input is captured back into the into
+the system.
+Um, so that's one that I think is really
+important and the other is
+we need to put
+not just services like ChatGPT, but the
+real deal high compute valuable services
+where people can start a startup or make
+a scientific discovery or whatever in
+broadly into many people's hands.
+>> Yeah. Yeah, and that's going to take new
+economic models or much cheaper
+uh, inference to to get it wider spread,
+right? And that's an infrastructure
+problem among many other problems to
+solve.
+You know, we we used to talk for years
+in OpenAI about when we were going to
+get through the compute crunch, when we
+were going to build like enough compute
+that we wouldn't be so strapped. I don't
+think we ever get out of it. If we do
+our job, if we keep driving the cost of
+intelligence down and the capabilities
+of intelligence up, I think uh, you
+know, effectively if that happens, the
+demand is uncapped.
+And
+the worlds where
+we don't build enough
+infrastructure,
+I think you get a crazy concentration of
+power and concentration of compute
+because people will just bid the price
+up and up and up. So the only thing that
+I really believe in as a long-term
+democratization strategy is to just make
+so much AI infrastructure available and
+make the models so good and so capable
+um, that we hope to get to a world where
+people are like,
+"I need help coming up with ideas for
+what to use all this compute for." I
+don't think we will in practice.
+Um, but I certainly think that if
+compute is very limited,
+you know, the richest people and the
+richest companies in the world will just
+sort of bid up the price to a kind of
+extreme degree. It'll be another kind of
+scarcity that that is um, monopolized.
+Where So this is a more data centers is
+actually a very egalitarian
+um, initiative
+in the sense that they can make AI
+access more widespread.
+>> I I would look at many examples
+throughout history. You know, one of the
+best things that we ever did for really
+increasing people's quality of life was
+to drive the price of electricity way
+down. Mhm. Price of energy broadly way
+down. Mhm. Um energy correlates
+incredibly well with quality of life, or
+at least it has for a long time. Maybe
+now it'll be more about AI.
+Um
+and
+by making energy abundant and shockingly
+cheap relative to what it cost 50, 200
+years ago,
+uh that has done like quite a bit for
+lifting the entire world up. I think we
+need to do the same thing with AI. Mhm.
+And I think that means you need a lot of
+it. And just like with energy, you need
+to innovate new ways to make it much
+more affordable. Yeah.
+Can I um give give a thought on on this
+whole issue as well? I think we've
+talked a little bit about
+uh you know, the broad access to AI,
+which I think is very important and and
+can create like
+you know, potentially a lot of new
+products that will be um very helpful
+for the world, very useful for people.
+Um I think one thing that, you know, we
+try to think about as well
+in in writing this blueprint is
+you know, ensuring that, you know,
+ordinary people who maybe, you know,
+aren't going to uh start start start up
+necessarily um all of them like aren't
+left behind by this technology. Um I
+think this is related to to uh something
+that that we might talk about, which is
+kind of
+how does AI change the composition of
+the economy? Does it uh move it more
+towards
+uh capital or towards like
+labor, but labor that that is done by by
+AI really? Um and and one of the things
+that we talk about in the blueprint is
+uh how do you monitor modernize the the
+the tax base for an economy that is like
+this? Uh uh and how do you distribute
+kind of
+uh this prosperity that, you know, will
+be created by this technology? Uh how do
+you make sure that this is prosperity
+for everyone and not like wealth for,
+you know, a relatively few few people.
+And so, this is something that we try to
+address in in the blueprint, but I'm
+curious if we can
+talk about it here as well.
+>> we totally should. A couple of the big
+ideas that I saw were
+have workers co-authoring how AI is
+deployed in their workspaces. I'd like
+to to ask you about that, Josh, and I'd
+also ask I'd like to ask all you about
+more broadly how society can capture the
+upside. What are the institutional forms
+that'll
+that'll take, but let's start with you,
+Josh. Sure. Just on the on this compute
+question for 1 second, I want to say the
+compute allocation problem, figuring out
+what things we use compute to help
+people do with AI will probably one of
+the most important society-wide
+questions to navigate over the next few
+years while compute is relatively
+scarce, and we should try to boost the
+amount of compute in the world as much
+and as quickly as we possibly can so we
+don't have to have painful trade-off
+questions where there's some
+extraordinary good we could provide to
+everyone, and we're stuck with a hard
+question where someone says, "Well, how
+are you going to pay for that?" because
+the cost of compute is so high. On
+getting workers involved in AI,
+I I actually I kind of want to back up
+and just acknowledge an elephant in the
+room, which is that a lot of workers are
+concerned about AI. They're worried
+about what AI means for them. They are
+not immediately excited at the prospect
+of of figuring out, "All right, how are
+we going to use AI in our workplace?"
+And they're thinking, "Oh my gosh, is
+the AI going to replace me?" And
+what I what I think is sort of the
+important first step here is that those
+of us who are working on AI and who are
+kind of the stewards for this
+have to be putting out things like this
+this blueprint document where we say,
+"Well, here's how we're going to
+advocate for policies to make sure that
+the economy is fair and that you are
+supported, no matter what." And then,
+given that we've made this level of
+safety net,
+now we can talk about, you know,
+something where where you have
+confidence in in us, we can talk
+together, have a good conversation, Um,
+we should figure out how do we empower
+unions to make wise choices about where
+and how to use AI. Um, how do we empower
+workers to participate in conversations
+about the acceptable use of AI in the
+workplace. I think a lot of folks are
+rightly concerned about AI surveillance
+in the workplace, making sure that
+workers are a part of the decisions
+about those types of things feels very
+important. And um, a big push on AI
+literacy to ensure that folks um,
+you know, get the tools they need to use
+AI to make their lives better, uh, to
+start small businesses, to to do all the
+kinds of things that, you know, will
+help them realize their potential. For
+sure. Um,
+what are some institutions that you've
+considered that allow everyone to
+capture some of the upside, Josh?
+Um,
+so
+let's see. For for new kinds of
+institutions, I think state capacity to
+measure pieces of the economy in, you
+know, greater granular depth so that
+there can be responses if there's, you
+know, like an economic shift in the
+place or not.
+>> yeah. Um, I think AI's actually a very
+exciting tool for making that more
+scalable and less expensive than it
+would have been in the past.
+>> Yeah. Uh, I I also think that there can
+be more institutions that are kind of in
+between corporations and governments,
+which have very very different levels of
+accountability governance-wise. There
+maybe is like a need for something with
+like more in between level of
+accountability. Um,
+that can
+provide uh,
+you know, like social safety net type
+services or Something between a
+corporate board and the regulator. Yeah,
+yeah, yeah. Like there's
+um,
+like this can't all just happen in
+private companies that have very minimal
+governance. Uh, and we also don't expect
+that government, which moves fairly
+slowly, is going to do all of it quite
+quickly. And so we sort of maybe need
+some in-between institutions that can
+help us prototype things. Um, this is
+like a little bit spitballing. Uh, and I
+I I don't think this is like quite
+covered in the blueprint, but uh, you
+you know, you asked and so that's I
+think in the innovative new institutions
+that I think we could do. Cool. Um, Sam,
+institutionally, how are you envisioning
+that people might broadly participate in
+the upside?
+I think
+we talked earlier about very broad
+access and giving a lot of people a lot
+of compute. Um, I
+you you hear these ideas like universal
+basic compute or other things with nice
+branding, but really what they mean is
+just like uh
+instead of the traditional thinking of
+we're going to give people, you know, a
+monthly stipend or money or whatever
+when AI does all the jobs, I think it's
+way better to say, "Actually, people are
+pretty good about knowing what they need
+and pretty creative about figuring out
+how to use things." But if people are
+boxed out of access to this resource,
+uh that will be
+a a challenge. I do suspect that we're
+going to have to make changes to how we
+tax like in a world where AI is doing
+most of the intellectual work in the
+world or at least of the work of today.
+Um,
+you know, we probably are going to need
+to explore some way to tax that instead
+of taxing human income in the
+traditional sense. Um, I suspect that we
+will need to provide new kinds of
+transition assistance, unemployment
+insurance, things like that. Um, and I
+suspect that eventually we will need to
+think about how people get to
+be an owner in the upside of all of this
+in new ways. Um
+you know, capitalism is dependent on a
+certain balance between labor and
+capital and if that gets totally out of
+whack, then the current system is not
+going to work and there'll have to be
+some sort of evolution. What that is I
+think is a very open question and again,
+part of the goal here is to throw out
+some ideas, but there's many more.
+Um
+and I will always leave some room and
+say maybe we're wrong and maybe no
+change at all is required and somehow
+this just works differently than we
+think.
+But again, in a spirit of trying to use
+the time we have to think and debate, it
+seems like a good time to start putting
+ideas here. Can I say something on this
+maybe we're wrong aspect? Like I I think
+one thing that you know, in the in the
+blueprint we we have, you know,
+proposals around like modernizing the
+the tax base and around like uh
+we talk about maybe even a 32-hour work
+week and and these types of things. I
+think there's there's something um
+important here about
+uh
+trying to create counter-cyclical
+measures where you know, conditional on
+disruption from uh from AI, we have kind
+of
+uh additional like unemployment
+insurance, uh we have these measures
+like the
+um
+32-hour work week, but then we um
+it's I think fairly important to me
+that, you know, some of these measures
+uh
+maybe are maybe some of these measures
+are good in the current world, but I
+think many of them would be quite
+disruptive and we're really talking
+about a world uh that uh
+that that changes a lot. And so, like to
+me
+institutionally something that we need
+is kind of um
+some thinking about
+what are potential disruptions that
+could occur from AI and
+what are things that we can implement as
+we as we see those coming
+uh to kind of uh
+counter the disruptions and uh
+distribute benefits uh
+broadly uh at that time. Um Yeah, and I
+saw one of the ideas in the report was
+portable benefits, since benefits are so
+linked to employers in America now. It
+sounded like there were a lot of
+Correct. Yeah, yeah. And this was this
+one I think an example of the one of the
+more kind of uh US-focused uh proposals,
+of course, uh but um
+uh but yeah.
+>> it's a great idea. I think it's insane
+we don't already have that and that like
+the way that the US benefits world has
+evolved is really bad, but I think it's
+a great idea. Mhm. No one should lose
+their health care if they lose their
+job. Like that just shouldn't happen.
+Agreed. Um so, Adrian, from inside the
+research organization, you're seeing
+this acceleration, it's real for you,
+you can see some some the um scientific
+um
+kind of
+progress that's being made with these
+models.
+Um
+what's
+what's our We want institutions. We want
+society to keep pace with technology.
+What What do you think the window is for
+adaptation?
+So, you know, it's it's a
+Well, I was going to say it's hard to
+put a number. I would say that there's a
+lot of uncertainty about these numbers.
+Uh we've talked uh I think about
+uh having an an automated researcher in
+2028 or late 2028 uh and March of 2028
+is the official goal. What's that?
+>> March of 2028 is the
+>> March, thank you. Um
+uh and
+I I think one useful thing to to think
+about here is once you have this
+automated researcher, which is an
+automated like AI researcher capable of
+doing AI research,
+you potentially have kind of like a
+double whammy of disruption, I would
+say. Like, first of all, you have a
+model that is capable of advanced
+cognitive work, clearly, which which AI
+research is. And so, that in itself is a
+disruption. It It may accelerate uh
+further AI progress. And so, um
+you know, I
+I can't tell you, you know, after that
+point exactly how much progress we'll
+have made like a year from then, but
+it's probably, you know, more than the
+the pace of progress that we've been
+making so far. And so, uh this is kind
+of the the type of window that uh that
+we're talking about in the video. Yeah.
+Thank you. Okay, so we are at the point
+in the conversation where we open up
+questions. It's not just me anymore.
+It's uh members of the community. So,
+I've got one here. Um
+it's from Svetlana Romanova. As AI
+becomes more capable, what which human
+qualities do you think will matter most
+in the future? I'd like to ask each of
+you one by one, Josh.
+Um you know, I think there are human
+qualities that are timeless and that
+will always matter. Uh character,
+commitment, effort, um compassion.
+I I think they're going to matter a lot.
+Yeah.
+Sam. All of those, creativity,
+understanding what other people want,
+but I will share a recent anecdote that
+really struck home for me that things
+don't quite go the same way. I went to
+my first robot cafe
+for the first like I was so excited to
+try. I thought I was going to love it.
+>> Mhm.
+And it was the most underwhelming
+experience. And I thought I was someone
+that did not need like the barista at
+Starbucks to smile at me and say hi and
+ask how my day was going. I really
+thought I was like didn't care about
+that. It turns out that I really want
+that. And walking into like push on the
+screen
+>> Mhm. and have the robot do the thing and
+give you a delicious cup of coffee Yeah.
+was like a deeply unfulfilling I don't
+want this experience.
+>> Yeah. And I thought I wouldn't have
+cared. I totally just those
+small interactions throughout the day. I
+I really appreciate them, too. Okay.
+Here Here's one. Should those
+>> Oh, yeah. That's fine. That's fine.
+No, go for it. Well, I mean, I think
+what I was going to say is a a little
+bit along the lines of of what Sam said.
+And I believe it's in the blueprint like
+uh
+humans
+need each other. Like I think we care
+about other humans.
+Um in fact, you know, to some extent uh
+one of the most
+uh
+uh scary things with the development of
+of technology and and social media,
+video games, and stuff like that is like
+maybe uh that has gotten us to lose a
+little bit of the connection that that
+we used to have. But I I I still think
+that it's something that matters
+tremendously to people and that they
+will recognize this more and more in
+fact uh as as AI becomes uh becomes more
+advanced and can do some of some of
+these other tasks that don't require
+human connection. And so uh that's like
+one big thing that I believe will um
+will expand. It seems like a good thing
+to me, right? That like this is um this
+can be of course like a type of work,
+right?
+You know, nursing and and uh and all
+these these types of works in the care
+uh economy, teaching. Yeah.
+And but, you know, it's also just
+important to to our lives, right? And I
+think that's to me like going to be the
+the big quality, like how good you are
+as a person to other people. Yes, I
+agree. Um okay, so in America things
+like healthcare, childcare, and elder
+care are very expensive. Um here's a
+question. How can AI expand access to
+those for everyday people? Josh?
+Um one thing I am so excited about is
+the way that AI can help provide
+the best uh healthcare in the world to
+everybody.
+Um I've heard a lot of stories from
+folks navigating the healthcare system
+that they didn't know where to go, um
+how to navigate the insurance,
+uh what specialist to talk to. And you
+hear stories of people bouncing around
+for a diagnosis for years and years and
+not getting anywhere. You hear about
+folks who are who are stuck in a
+healthcare system where even if you have
+the most caring, compassionate nurses,
+and doctors, there's not enough time to
+give everyone the best quality care. And
+I think that AI is going to make it
+possible to deliver the best quality
+care at scale. I don't think it's going
+to replace doctors. I think it's going
+to make their workloads manageable. And
+I think it's going to make it possible
+for patients to get the best experience
+possible.
+>> Yeah, I agree with that. A lot of
+patient empowerment out there. So, yeah.
+Uh
+we have all told stories many times of
+things we've seen on uh social media
+about people having this like amazing
+healthcare experience. Uh I don't have
+anything that amazing, but I'll tell my
+own because at least it happened to me.
+Uh I recently got a blood test. Uh there
+were like nothing seriously wrong, but a
+few markers were just like kind of out
+of their range, and you know, you kind
+of scan down. There's like 100 things,
+and you just look at the list of things
+that are out of range, and the ones that
+are like a little bit out of range. I
+asked my doctor, he was like, uh you
+know, probably those are all close
+enough, it's fine. I put it in ChatGPT,
+it said, yeah, you're fine, but like
+here's what's going on, take this one
+supplement, get your blood test again in
+a month. Mhm. You should be okay. And it
+did. Again, I wasn't like that sick, I
+wasn't but like the fact that I could
+just like upload my blood test and
+instantly get the right answer. For like
+a kind of complex thing.
+>> Yeah.
+Was an amazing experience. Uh and I
+think there will be many things like
+that across healthcare education and all
+these other areas, elder care. You know,
+that's one where I think we want people
+doing that. Very much. Yeah. But there
+will be a lot of ways we can really
+drive down the cost of Yeah. um
+healthcare and education and things like
+that. For sure.
+>> And even personalized learning like it
+can still be humans but you can figure
+out how to teach individuals, right? Um
+you know, how do you think about it?
+Yeah, I mean, you know, I would say
+similar things of course. I mean
+another basic thing in terms of
+healthcare, you know, that I hope at
+least is is simply that, you know, AI
+will be able to help medical research
+and that, you know, that that's like a
+basic thing that that would make
+uh healthcare better for people. But
+also, you know,
+I just talked about
+the care economy and and I think to some
+extent, you know, to the extent that AI
+can
+um
+facilitate some of the of the more, you
+know, bureaucratic, frankly, aspects of
+of healthcare and and help us have more
+people actually, you know, providing the
+the actual
+um the actual healthcare
+uh to
+to individuals. That that seems like
+like a a positive thing. Like it's not
+AI would be providing
+um
+would be doing this. We would be freeing
+up
+people to to actually uh do this work.
+Yeah. We can hope. We we've talked a lot
+about the capability overhang this year,
+how it
+AI has always
+capable of so many things that most
+folks are not leaning into it for. And I
+sometimes suspect that it's because
+they're resigned to the world like it
+is, right? I think PG calls it schlepp
+blindness, right? So they're they're
+they have ceased to consider that
+something better is possible. Um
+so I think they're going to start
+leaning in more, right? Um
+and and I think when they lean in that
+their behavior is actually what will
+change society as much as any
+technological breakthrough. Just that
+moment of adoption. Um as you in your
+lives
+what are the moments where you've seen
+somebody kind of light up and realize,
+oh I I can do this. I don't have to live
+resigned anymore to the old ways?
+Um wait, I've taken a lot of questions
+first. Adrian, do you want to take a
+crack at this?
+Now you get time to think about it.
+Oh my god.
+Wow. Well, Yeah, putting you on the
+spot. Yeah, maybe I maybe I maybe I do
+want time to think about this, but
+you know, I mean to your point, I think
+it
+I think it's definitely the case that
+uh that people take a while to adapt to
+new technologies. I think to some
+extent, you know, the the capability
+overhang might be large in terms of
+capabil- uh capabilities versus how much
+people are actually using them. Um
+I think there is an extent to which
+that's a function
+of how fast the capabilities are
+improving versus how fast people are
+used to, you know, things getting uh
+things getting better. I have a favorite
+to mention.
+>> Yeah.
+My favorite of There are many options
+here, but my favorite of all is watching
+parents who are coders by training watch
+watching the parent watch their kids use
+Codex Mhm. Ooh, for the first time.
+>> Mhm.
+And uh a kid who has a bunch of ideas
+and no idea about like what the
+traditional limits are what would be
+hard or easy, just start describing a
+video game
+and having Codex make it.
+Uh and the the kind of like creative
+journey the kid goes through. I mean,
+often you see the kid doing this mostly
+by voice.
+>> Yeah. And the parent is just like,
+that's not going to work, and then it
+works, and then they're like, wow, my
+kid is going to grow up in a world where
+he or she just like expects this this
+happens. Like, and I kind of still like
+I wouldn't even thought to try that cuz
+I would've been so certain it didn't
+work.
+>> Yeah. So like, watching
+watching it through the parent's eyes
+the kid do it for the first time,
+especially if the parent is a software
+engineer by training, is awesome. That's
+fascinating. And this is a tale as old
+as time, right? Like the
+>> this is a
+tale as old as time, right? Like the
+kids always know how to use the the VCR
+in the '80s or whatever, right? And
+yeah.
+>> Um I
+just on the capability overhang and how
+fast people notice when a capability has
+arrived, there's an interesting time
+scale mismatch where people have like a
+who who aren't super in the know on AI
+have this like distant awareness that
+something is happening. They know
+there's a product out there. Once every
+few months they might check it out. They
+don't immediately and instinctively
+probe it to the maximal extent of its
+capabilities.
+Uh and they often don't put it on the
+thinking setting. Like they don't know
+that reasoning models have happened.
+They stay on the default chat model
+that's that's right out there. And so
+they wind up with this misperception
+that things aren't moving as fast as
+they are. And you hear people talk
+about, "Well, there's hallucinations.
+It's slop. It's making mistakes. It's
+inaccurate. Why would they ever tell us
+that it's going to do, you know, these
+great things?" And uh this like visceral
+belief gap is I think an issue that will
+get overcome when they start to see
+other folks and institutions very
+successfully use AI at sort of the
+maximal reasoning settings, at the most
+capable settings, in ways that are
+shocking to them. Um like this video
+game example, but sort of like at scale
+for society as a whole. Uh they're going
+to see a lot of people get diagnoses
+that, you know, they wouldn't have
+expected that someone could get quickly.
+And it's going to update them. And I
+think I think that's just like an
+interesting phenomenon that the the time
+scale for AI progress is weeks and
+months. And the time scale for people to
+currently checking back is like every
+half year or something. And
+yeah, some big change will happen when
+people um realize the maximal extent of
+capabilities today. Yeah. Um I agree.
+The uh the point you brought up, Sam,
+about the kids really illustrates for me
+what an advantage
+creative people have. Like there are
+some folks that are just kind of a font
+of ideas. Many of those ideas have never
+been realized. Some are scientists, some
+are artists, many are children. Um and
+it feels like the floodgates are opening
+for them to realize more things.
+I think you mentioned that you would
+actually burn through your Codex list,
+and you're not having it run all night
+anymore.
+We just need to make a model that helps
+you come up with good new ideas. I
+actually think this will be one of the
+most exciting things to do. I don't
+think we're that far away from a model
+where you can say, "Go look through all
+my text messages, all my email, look at
+my entire computer,
+anything you can find about me, and just
+suggest ideas that I've like gestured at
+as fragments or that might be
+interesting to me." And I'll build
+those. Yeah. Yeah, agreed. A thought
+partner, I see a lot of people using it
+like that. Well, I think we're wrapping
+up here. So, thank you all for joining
+us today,
+and thank you, Sam, Josh, Adrian. This
+has been pretty cool.
+It was a lot of fun. Thank you. Yeah.
+Um so, the ideas discussed may sound
+ambitious
+to you, and they're meant to be. Um but
+we know that they're also early and
+exploratory. We're offering them
+not as a final plan, but as a starting
+point in a very public conversation with
+policy makers and everyone in society to
+encourage more discussion and research
+and debate. Um OpenAI wants this
+conversation to continue.
+The company, we are inviting feedback
+through
+a new email address. It's
+newindustrialpolicy.openai.com.
+Please send us your best ideas.
+We're launching a pilot program of
+fellowships and focused research grants
+for up to $100,000 in funding and up to
+a million in API credits. And we're
+convening further discussions at the new
+OpenAI workshop opening in Washington,
+D.C. in May. So, thank you again for
+being part of this forum. We appreciate
+the time and thought that everyone is
+bringing to this conversation, and we
+look forward to continuing it.

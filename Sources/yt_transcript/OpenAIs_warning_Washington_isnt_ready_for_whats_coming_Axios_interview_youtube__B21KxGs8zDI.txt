@@ -1,0 +1,1006 @@
+I'm Mike
+Allen, co-founder of Axios.
+We're talking today to Sam
+Altman, co-founder
+and CEO of open AI.
+We'll talk to you about Super
+intelligence, the models
+that they have coming
+and what DC and you need to do
+to get ready.
+Sam, you're out
+with a very ambitious
+new agenda
+for Washington Business
+Society to prepare
+for super intelligence.
+And as I studied this,
+the number one word that came
+across to me was urgent.
+You're saying
+the outside world
+doesn't get what's coming?
+What are you seeing?
+That we haven't seen yet?
+Yeah.
+First of all, these are ideas.
+This.
+I think an agenda
+is too strong of a word.
+We want to put these things
+into the conversation.
+Some will be good,
+some will be bad.
+But as you said,
+we do feel a sense of urgency.
+And we want to see
+the debate of these issues,
+really start to happen
+with seriousness.
+Again, there
+probably
+be many more solutions,
+better solutions
+than we can think of ourselves
+and the broader world.
+But we do think that the time
+is now to get serious
+about debating these issues
+so that we can begin
+to have some solutions
+in place
+before the change
+that we see
+coming really comes down.
+We may be wrong.
+It is possible that
+even if the technology
+stays on the path
+that we expected to stay
+on, society takes much longer
+to adapt
+to some of these changes.
+Then,
+than we would expect.
+But it does feel like now
+AI is beginning to do
+increasing amounts
+of real work,
+and some of the
+transformations
+that we've been
+wondering about,
+over the last few years
+feel like
+they're starting to happen.
+So as these models
+get very good
+at writing code, at doing
+other kinds of knowledge
+work, particularly
+as they get good at doing
+kinds of new science,
+the economy,
+the way our society functions,
+the shape of work,
+we think those things
+are going to change.
+And we'd like to see people
+begin
+to think about how
+that how that should go.
+So, Sam, a lot of these ideas
+aren't palatable
+in today's Washington,
+but they're going to be music
+to the ears
+of a lot of nervous
+people out there
+who are worried that
+I will upend their lives.
+We've them broke.
+How do you bridge that gap?
+Part of what we try
+to do
+throughout the history of open
+AI is just talk about,
+with appropriate
+uncertainty,
+what we see coming.
+And we have not always
+been right,
+but sometimes,
+pretty often,
+I think we have been and
+and I think
+we have a responsibility
+as to play a sort of
+role as an educator on
+what we see coming
+down the research pipeline.
+For a long time,
+we've said things
+that at the time we said them
+originally
+were considered like,
+you know, some more polite
+version of crazy.
+And again,
+sometimes we've been wrong
+and we'll be wrong
+about some things
+in the future, too.
+But part of our job,
+and I think part of how we can
+contribute to society is say,
+here's what we see coming.
+We may be wrong.
+We may be right
+if we are right.
+Here are the kinds of ideas
+that we think might work
+given the particular shape of
+what is coming.
+But it's really not up to it's
+obviously
+not up to us to decide.
+So our goal here is to,
+put some ideas out
+early for debate.
+And in the same way
+that the ideas
+we were putting out
+a few years ago
+were early, but some of them
+turned out to be important.
+I think some of these ideas
+will turn out to be important
+to the next.
+We talked about this earlier,
+but already the models
+are incredibly capable
+and having,
+you know, real impact
+on science and the economy.
+Two of the most important
+drivers
+of how we live our lives,
+our quality of life.
+But the next
+generation of models,
+will be a very significant
+step forward. And
+as we prepare to
+get ready to launch those,
+I think this is an important
+conversation to have.
+Sam, put some meat
+on that bone.
+Like a very significant
+step forward.
+This is my godlike power.
+Lot of fears about the cyber
+attack.
+Ramifications of this.
+But help us understand
+what's coming.
+What's under the sheet?
+What's in the garage?
+Let's say that
+the current models can help
+scientists
+make small discoveries.
+I really don't
+want to overstate
+what the current models
+are capable of, but
+you see these amazing things
+from scientists on,
+you know, Twitter
+or other platforms saying,
+I use GPT 5.4
+and it help me do this
+amazing thing,
+or that amazing thing.
+And, I would expect that
+with the next class of models,
+you start to see people,
+you start to see people say,
+this helped me
+make the most important
+discovery of my decade
+or maybe my career.
+So that kind of level like,
+you know, maybe not win
+a Nobel Prize on its own,
+but like a significant, career
+defining discovery,
+on the kind of knowledge
+work side,
+I suspect that,
+you know, current models.
+Can you hear people
+say maybe they're like, twice
+as productive or three times
+as productive
+as they used to be as a coder.
+And maybe you'll start
+to hear people,
+say, I'm able to do
+like the work of a whole team
+with these tools.
+So if it's, you know,
+me and x hundred GPUs,
+we can do the work
+of a whole software team.
+So that's quite significant.
+On the on the scary side.
+The main areas
+we currently track
+in our preparedness
+framework are
+cybersecurity, bio,
+and actually
+any issue of time.
+Let me stop at those two.
+I suspect in the next year
+we will see
+significant threats
+we have to mitigate,
+from cyber.
+And these models
+are already quite capable and
+will get much more capable.
+And then on bio,
+this is something we've been
+talking about a lot.
+The models are clearly going
+to get very good
+at helping people
+do biology
+at an advanced level.
+Wonderful
+things are going to happen
+there. Will see
+a bunch of diseases get cured.
+Someone is going to try
+to misuse those and
+for now, when the models,
+the frontier models
+are all sort of in the hands
+of pretty responsible
+companies,
+I think we can mitigate
+those by the companies
+aligning the models
+and having good classifiers
+and good
+safety stocks.
+But we're not that far away
+from a world where
+there are incredibly capable
+open source models
+that are very good
+at biology
+and the needs for
+society to be resilient to
+terrorist groups.
+Using these models
+to try to create
+novel pathogens is like,
+that's no longer
+a theoretical thing,
+or it's not going to be
+for much longer.
+So part of the reason
+that we are trying to push
+also in this,
+blueprint ideas
+around societal resilience
+is a realization
+that AI safety
+or safety
+in a world of powerful,
+I cannot be done
+by the companies alone.
+When you mentioned cyber
+in the next year,
+something that Jim and I have
+heard a lot, from the
+AI companies is
+there could well be a world
+shaking cyber attack
+this year.
+It would get people's
+attention.
+It sounds like you agree
+with that.
+I think that's
+totally possible.
+Yes, I think
+I think to avoid that,
+it will require
+a tremendous amount of work
+also in a sort of resilience
+style approach.
+Again, it's not just like
+make one
+AI model safe,
+it is defenders.
+We have this thing called
+a trusted access program.
+Other things, other companies
+of other things.
+But, you know, cybersecurity
+companies, the major
+platforms, the governments
+using this technology
+to try to rapidly
+secure their systems,
+the open
+source stack, all of that.
+That's that's quite important.
+Now, last one on this,
+given the overwhelming power
+that you see AI having,
+what's the case
+against nationalizing open
+AI and your competitors?
+I actually think
+in a different time
+we used to say this a lot,
+the government should be doing
+this kind of work.
+And in a different time,
+I think
+it would have happened.
+If you look
+at some of the great expensive
+infrastructure
+projects of history
+or just scientific progress
+projects,
+things
+like the Apollo program,
+the Eisenhower Highway system,
+the Manhattan Project,
+these were government projects
+and in a different time,
+I think the creation of AGI
+would have been
+a government project, too.
+I don't think in the current
+way the world works,
+that is likely
+to be successful.
+And so I think
+the biggest case against
+nationalization would be that
+we need the US to succeed at
+building superintelligence in
+a way that is aligned
+with the democratic values
+of the United States
+before somebody else does.
+And that probably
+wouldn't work
+as a government project.
+I think that's a sad thing.
+However,
+I do think
+absolutely, the companies
+developing this
+and the government
+have to work
+extremely closely together.
+I don't think this works
+as like a standard
+or a company
+in you're the government.
+There's going to have to be
+very,
+very deep partnership here.
+But that's not happening now.
+What we're trying
+and I think we're
+working very closely
+with the government.
+And what's the most important
+next step or what's the gap
+that needs to be closed fast,
+like this year?
+Well,
+you mentioned a great one
+already,
+which is cyber security.
+I think biosecurity is
+another really important one.
+And then there are
+some other things
+here, like
+building our infrastructure,
+some of these economic
+ideas and the blueprint,
+that maybe doesn't have to
+be closed this year,
+but pretty quickly.
+How far are we from
+superintelligence?
+How far are we from AGI?
+Artificial general
+intelligence, human
+like capability of
+for your models,
+we're close enough to AGI
+that,
+the precise
+definition matters.
+Some people would say
+we're already there.
+Some people would say we're
+not there yet.
+The fact that AI
+is discovering new,
+legitimately
+new scientific knowledge
+and the fact that AI is doing
+serious, valuable
+economic work
+at real scale,
+means wherever you think
+we are on that curve
+and what it
+where if you want to label AGI
+on that curve,
+we're quite far along
+like this is
+we are in a new
+a new paradigm here
+of some sort.
+Faster
+than people expect, faster
+than people are prepared for.
+I would say already,
+major swaths of knowledge
+work have been transformed.
+The world has, you know,
+adopted that
+at different rates.
+But certainly
+what it meant to be a coder
+at the beginning of 2025
+versus
+the beginning of 2026
+were very different things.
+So, Sam,
+in your new industrial policy,
+you're saying as vividly
+as you ever have
+and in this interview,
+you're saying as vividly
+as you ever have that
+I will transform
+every aspect of our lives.
+Why should people trust you
+to be at the forefront of it?
+First of all,
+not literally every.
+I think there
+will be many things,
+and I think this is wonderful.
+Where
+we only care
+about other people,
+we will spend more time
+with other people.
+People will remain
+the most important
+part of our lives.
+You know,
+we'll have these incredibly
+smart machines
+doing stuff around us.
+And the most fundamental part
+of what it means to be human,
+that's not going to transform
+at all.
+And I think
+this is really important.
+Like the society may change
+in a lot of ways
+what it means to be a,
+you know,
+what it means to be a person,
+what it means,
+some of the civilian life, how
+we choose to spend our time,
+what we really want.
+We'll have more flexibility
+and more ability to
+achieve. But,
+you know,
+for hundreds,
+thousands,
+tens of thousands of years,
+we've been driven
+by a lot of the same things.
+We want more of those.
+We want higher quality
+connections
+with people.
+We want more time to,
+you know, spend in nature,
+do what makes us happy.
+And I think we'll have that
+the core
+of what it means to be a human
+and to have a fulfilling life.
+I think that's
+that's pretty deep.
+And that's not going to change
+a lot of other things
+about the economy,
+the way society works,
+those may change a lot.
+But I think it's really
+when you get that point
+across,
+on the trust point,
+it's incredibly
+important that people building
+AI are
+high integrity,
+trustworthy people.
+And I think almost everybody
+involved in our industry
+feels the gravity
+of what we're doing.
+And so we all take
+that responsibility
+very seriously.
+We feel that weight every day.
+We also think it's very
+important that no one person
+is making
+the decisions by themselves
+that are going to impact
+all of us.
+I don't think we should have
+to trust a single person
+to get every decision right.
+We really believe
+in the democratization of AI.
+We really believe
+in putting this tool
+in the hands of people
+and letting people
+understand it.
+Figure out what rules society
+collectively
+wants to put around it,
+and most importantly, how
+we're going to integrate it
+into our lives
+and have all these incredible
+benefits
+that we think are possible.
+So plunging into your ideas,
+this isn't Trump friendly
+by any means.
+One of our editors
+said this reads
+like a Bernie Sanders
+fever dream,
+as any of that's been pre-sold
+to the administration
+or to the Hill.
+Or how do you plan to move
+the ball
+on these ideas
+in this
+political policy environment?
+We've talked to
+Democrats
+about some of these ideas.
+We talked to Republicans
+about some of these ideas.
+Again, as I said earlier,
+I'm sure they aren't all good.
+And the goal here
+is really to start
+a conversation.
+That said, the receptiveness
+from all directions
+to the fact
+that we are going to have to
+try some different things,
+and the sooner
+we can start talking to them,
+the better, has surprised me.
+On the upside,
+and one of the,
+like, staunchest
+free market
+libertarian Republicans,
+whatever you would
+call themselves, people
+that I know
+said something like,
+look,
+I hate to give any airtime
+to ideas like these,
+but capitalism
+has depended on some balance
+between labor and capital.
+And if I goes the way
+I think this person talking
+thinks it's going to go,
+then way too much
+leverage is going to be
+with capital
+and not with labor
+in the traditional sense,
+even though of course,
+there'll be new jobs
+and we're going to have to
+think about new kinds of ideas
+to sort of keep
+capitalism thriving.
+And what that idea
+is, I don't know.
+But if that dude
+is willing to say it's time
+to think about
+how to how to include
+more people in capitalism
+and the way that we do
+that may have to shift with I,
+then my sense of society
+as a whole is pretty ready
+for that conversation.
+That dude is a
+Republican senator,
+Republican policy person.
+So what?
+A member
+of the administration,
+a cabinet secretary,
+like a senior,
+I don't want to say exactly,
+but like a senior
+Republican person.
+Right. Got it.
+So for our viewers,
+what's be super specific,
+what is most
+doable in your blueprint
+and what's your moonshot?
+Honestly,
+I think where there's
+the most energy right now
+for something
+tactical is around energy,
+electricity prices
+and the desire
+to figure out a way
+that we're going to build
+more energy faster
+to keep
+electricity prices down
+seems to have
+quite
+a lot of political support.
+So that's one thing
+where I would say
+like this is pretty standard.
+There's other ideas like,
+you know, privacy
+and AI that also
+I think something will happen
+and it's
+pretty non-controversial
+and there's like quite,
+quite a bit of support.
+And then
+and then
+there's like ideas
+in the middle about like,
+okay, how much auditing should
+we have on Frontier Systems?
+We don't want to overregulate,
+but we don't want to big risk.
+So I'd say
+those are kind of like
+feel more complex.
+And then the idea is
+we're talking
+about a little bit earlier,
+like the big sort of shifts
+to how you make a change
+to the tax system
+or the economy.
+In a larger sense,
+I'd say those are still
+now in the Overton window,
+but near the edges.
+So to zoom out
+for a second, Sam,
+the premise of all of this
+is a functional government.
+Where
+are you going to find that?
+In my lifetime, I don't think
+we've ever had
+a super functional government.
+And yet we have managed
+to make great strides
+as a country.
+I think part of a democracy
+is that you have to
+manage system chaos,
+and stuff is not always
+as easy
+as you would like.
+I'm always biased,
+like, too optimistic, but
+I assume we'll figure it out.
+Having and seeing the power
+that you personally have
+and by extension, open AI.
+How has that changed
+you personally?
+It's a very weird experience
+for sure.
+I, I remember a conversation
+I had with somebody who works
+on our post training team.
+The thing that's sort of like
+the team
+that decides how ChatGPT
+is going to feel, to talk to,
+and she was saying
+something like,
+you know,
+never before in human history
+have close to a billion people
+been talking to the same,
+like virtual brain.
+And these changes
+that we make,
+you know, these like
+subtle changes to it, does it,
+you know, talk a little bit
+more in this style,
+a little bit more
+in that style.
+The the impact of that is
+just not something that
+any of us
+that no single person
+could have, like,
+you know, no single person
+could talk to a billion people
+every day or whatever.
+And so obviously, you,
+you know,
+you try to make
+the best decisions
+that you can.
+And when you're in the grind,
+you don't often feel
+like I'm doing this like,
+you know, big,
+historic, weighty thing.
+You're just kind of like
+trying to solve
+whatever the tactical problem
+in front of you is.
+But the rare times
+where you do get to step back
+and think about like,
+man, we're only one company
+here.
+There's many companies
+developing this.
+I'm only one voice
+inside the company,
+obviously
+a big one. But this is
+it's like
+an unbelievable honor.
+Cool thing, scary thing.
+Altogether to get to, like,
+be in this moment.
+That the strongest I ever felt
+it was when we were,
+we had finished
+training GPT four.
+We didn't release it
+for many months after
+we finished it, but we knew
+we had this incredible thing.
+We knew that
+the world was never
+quite going to be the same,
+and we knew that
+the way we released it
+was hopefully going
+to nudge things in a better
+but possibly
+a worse direction.
+And that time where
+this relatively small
+number of people in the world
+knew this thing
+and we couldn't
+talk about it yet,
+and we knew that
+it was going to
+have this gigantic impact.
+I think there's no way
+to live through that,
+not have it change you
+for good and bad.
+Mostly for good,
+but in all sorts of ways.
+How for bad?
+You live with like. Or.
+I live with a lot of
+stress,
+anxiety, weights, whatever.
+And I don't think
+I have a very normal life
+anymore.
+Did you have a normal
+life for,
+relatively to know for sure?
+Thank you.
+Quick wrap around,
+my nephews are early career.
+They're very entrepreneurial.
+When they found out
+we were talking,
+they all had
+the same question.
+And it was about the future
+of AI pricing.
+And specifically,
+they picked up on your quote.
+We see a future
+where intelligence
+is a utility
+like electricity or water.
+How does that work?
+I didn't necessarily mean
+that about pricing,
+but I'll get to
+that to what I meant.
+Like, you know, you pay
+an electricity
+bill to your house
+and then you plug in
+whatever you want,
+like you have
+your computer,
+your oven,
+you know, like my kids
+toys, whatever.
+All use this electricity.
+And I get to use it
+in all sorts of ways.
+And this sort of like,
+people can come up
+with these brilliant things
+and I plug them in
+and then, you know,
+I don't really think about it,
+but there's this, like amazing
+amount of work
+to generate electricity,
+go to my house at a kind of
+amazingly cheap price,
+all things considered.
+That's come down
+hugely over time.
+And once a month
+I pay my electricity bill
+and I get to do all this,
+like, amazing stuff.
+And I think about the stuff,
+not really the electricity.
+I think I will be the same.
+You will have this
+personal super assistant
+running in the cloud.
+It will do a lot of work.
+It'll plug into devices,
+different products.
+You'll log into all these
+different services with you.
+It'll be running
+in the background
+thinking for you,
+doing all this stuff.
+And you know,
+if you use it a lot
+or use it at high
+levels of intelligence,
+you'll have a higher bill
+one month.
+And if you use it less,
+you'll have a lower bill.
+But you'll have this
+intelligence
+that really knows you,
+and you can kind of take it
+anywhere.
+And in the same way
+that you probably don't
+think about electricity
+all the time,
+you just think about
+all the things you use that
+are powered by electricity.
+And then you have this,
+like one service,
+this utility.
+That's what we met
+up on the pricing side.
+The, the price per
+unit of intelligence,
+I suspect to continue
+to will will continue to drop.
+Incredibly, if we can build
+enough infrastructure,
+there's so much demand
+for this in the world
+that I can see
+like a very weird supply
+constraint.
+And then prices go up.
+I think that'd be bad.
+That's
+why we should build so much.
+But assuming we can build
+enough, I think like the price
+per unit will continue to fall
+at the rate
+it's been falling,
+which is astronomically fast.
+I also think that
+we have continued to see
+that people will pay
+a lot more for the frontier
+of intelligence.
+So you'll have like
+the price
+of last years of intelligence.
+Fine, fine, fine, fine,
+and the price of the frontier.
+And people always want
+a bigger, smarter model
+thinking
+more that'll keep going up,
+because one of the guys
+who's a partner in a startup
+said,
+I'm legitimately worried
+a change in AI pricing
+could turn
+our business upside down.
+So far,
+pricing has only gone
+in one direction and again,
+without something
+weird happening around
+us not building enough supply,
+I'd expect that
+to continue to go forward.
+But I also think
+the world clearly
+wants bigger, smarter models,
+and those will cost a premium
+until their cost comes down
+to some of them.
+Thank you for joining us
+behind the curtain. Thank you.

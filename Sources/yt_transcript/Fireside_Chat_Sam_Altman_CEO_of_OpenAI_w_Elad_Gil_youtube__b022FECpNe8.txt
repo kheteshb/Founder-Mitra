@@ -1,0 +1,1521 @@
+hi can everybody hear me okay
+yes well thanks for everybody for coming
+um thanks a huge thanks to notion for
+hosting uh for Ivan and team for having
+us here today so thanks so much
+I think as we get to dire and dire
+Economic Times we'll be one of the two
+companies hiring so please uh bye
+um uh the purpose of the event today is
+for a twofold number one is um just
+getting people back together in a staff
+more regularly and so you're not going
+to be hosting an event every month or
+two around different topics we didn't
+want David Stacks around the changing
+economic environment a couple months ago
+I'm very pleased to have Stanwood from
+here today to talk about I think one of
+the most interesting things that's
+happening right now in terms of the
+shift that are occurring in AI
+um and so really the purpose is getting
+back community in San Francisco and then
+simultaneously you know discussing
+related topics
+um and I think we have like the lowest
+chairs in the history of like a speaking
+event that's quite low I almost feel
+like I'm at a campsite by a campfire and
+nobody can see me
+um but uh thanks everybody for
+um making it um makeup economic
+prognostications too yeah absolutely I'm
+happy to ask about that at the end yeah
+um so I wanted to introduce Sam really
+quickly um Sam has probably known to
+everybody here
+um he's a Serial founder he was the
+president of YC he's the CEO of openai
+he's an investor in everything from
+Airbnb Airbnb and stripe
+um to really exciting companies in
+Fusion like Ilion um he helped set up
+worldcoin which is the crypto protocol
+and so he's done a bit of everything and
+everything good so
+um you know he's welcome to Sam and
+thanks for joining us thanks for having
+me
+um so we have a lot to cover today and
+we're basically going to go from
+everything from like the history of AI
+on through to
+um you know are we going to face that AI
+apocalypse eventually and so maybe we
+can start on a positive note and I'd
+just love to hear your view of
+um you know history of AI what has
+changed over time in the course of being
+involved and then running that company
+and then we can talk a bit more about
+some of the current things that are
+happening yeah
+um
+I think in some sense it's been this
+like long continuous Arc that has been
+when the computer bends
+um but the thing that is working now
+this idea of neural networks is
+obviously not a new idea it was like
+left or dead for a long time but
+it's remarkable
+this one
+mike check we're going to switch the
+mics real quick make it a little more
+Audible for everyone
+and uh Africa gets that was the more
+embarrassed
+is this better all right
+so so I think it's just been this you
+know long-standing idea that people have
+been talking about since the computers
+are have worked have been invented
+um and we've finally got enough compute
+for it to work
+there's like a little bit more to the
+story than that I think a significant
+thing that happened was the shift to
+these large unsupervised models that was
+sort of not what most people predicted
+if we go back five or ten years
+um but like fundamentally the Miracles
+are we have like an algorithm that can
+really truly genuinely learn and we can
+throw more compute at it and it gets
+predictably better
+um how did and I think we need to talk
+really deeply into the mic so I'm going
+to be able to hear us but um how do we
+get to the current AI stack I mean it
+seems like there's been a really big
+Paradigm Shift towards these big
+unsupervised models from a lot of the
+things that came before and so I'm a
+little bit curious like you know what
+causes shift from the sort of CNN RNN
+and sort of standard gain world that we
+had even just three four years ago and
+then Transformers came out with a paper
+in 2017 I think it was and then it took
+a year or two for things to really kind
+of gel and so I'm just sort of curious
+about you know what what led us to where
+we are today from a model perspective
+the the plans in the AI field if we
+rewind back to like 2015 or something is
+that we were gonna
+and opening hours one of these people
+you know we were going to like train
+agents RL agents to play games and then
+we would put them in more and more
+sophisticated like multi-agent
+environments and they would have to
+learn all these social skills and how to
+interact with each other and
+you know like eat each other or whatever
+and then uh eventually they would like
+learn that they needed to learn human
+knowledge and they would do that
+um that was kind of a path that a lot of
+people thought
+was what made sense and almost very few
+people predicted that actually we'd be
+able to flip it around and first we
+could have models learn like all of
+human knowledge
+um In This Very non-agentic way and then
+once they had that represented you could
+like use them to like do these more
+sophisticated tasks but this idea that
+you were just gonna go like read all of
+the texts ever written by humans on the
+internet with no particular supervision
+signal just trying to predict the next
+word one at a time
+um was like a very laughable idea when
+we started doing that and it's gone like
+further certainly than I thought it
+would go and I think most people in the
+field
+um Transformers were obviously a huge
+part of that one of these rare times
+where we got something that was like
+orders of magnitude more efficient more
+compute efficient than the thing that
+came before it
+um really good at you know lots of good
+ideas about Transformers but like really
+good at making use of the hardware that
+we have at the time that we have also
+um
+but but really that one like fundamental
+idea that we can
+you know scale up these large
+unsupervised models and get these like
+quite surprising results get the zero
+shot learning working which I still
+think is like somewhat miraculous
+um that was like quite not it's one of
+these things that looks incredibly
+obvious in hindsight but if you told
+someone that four or five years ago they
+would look at you like you have no idea
+what you're talking about
+yeah and I I think that's been applied
+in really interesting ways by open AI
+obviously there's uh GPT in the large
+language models there's Dolly uh there's
+new apis like whisper uh which is a
+really cool thing that you folks are
+doing in terms of speech to text what
+are some of the big directions or sort
+of uh areas that open AI is most focused
+on going forward
+I mean definitely we're very excited to
+see how much further we can push
+uh this same style of model you know to
+like be way way better so still like a
+language model or increasingly probably
+everything will be multimodal but these
+multimodal models in the spirit of the
+GPT Paradigm
+um it just goes Super far and I think
+like
+we we don't we are far from the top of
+that curve so there's there's still a
+lot of exciting stuff to do there
+um we we like to build things that are
+useful to people and so you know gpt3
+has found limited use but real use uh
+and we believe that as we make these
+models bigger and more powerful uh they
+will do a lot of things
+um you know co-pilot has been great for
+coding but we're we're pretty optimistic
+that there can be like co-pilot for X
+for many values of X and the amount of
+knowledge work augmentation that that
+can do even if we never figure out
+another big research idea in all of the
+open AI trajectory which seems unlikely
+I think would still go quite far
+and it is the intention to stick to the
+API layer or build applications for
+cells over time or how you're thinking
+about sort of broader Direction
+somewhat open-minded about that um
+I think that apis and open source models
+are the best way to like grow the
+ecosystem and that will be like a very
+key thrust of what we do
+um I'm very happy that we built the kind
+of co-pilot
+end-to-end experience uh with Microsoft
+and I I think without doing that people
+wouldn't quite appreciate that I same
+thing with like with Dolly we put out
+this thing in Labs because we wanted
+people to just be able to explore it and
+use it so I think it's like a safe app
+it will do other things like that in the
+future but this idea that there's going
+to be like this explosion of new
+like companies business models products
+that were just like unimaginable and we
+want to enable as many of those as
+possible uh and be kind of like the core
+intelligence layer platform layer
+whatever um
+that's like that's sort of pretty
+exciting to us
+what do you think is the most
+interesting thing in ml or AI that open
+AI is not working
+well if you think something's really
+interesting I try to work on it but
+there's a lot of stuff that we're just
+like kind of
+too small or too distracted to do one
+one particular category is uh
+powerful small models so models that are
+meant to do one thing really well but
+not the big general purpose stuff we do
+or meant to run on like one piece of
+consumer Hardware uh I think were
+not super focused on that because it
+doesn't feel like quite the most direct
+AGI path
+um but in terms of like amazing work
+that people are doing that will add like
+huge amounts of value and change the way
+we use products I think these like
+somewhat more narrow but very powerful
+small models there's like a lot of juice
+to squeeze there
+can people hear in the back or do we
+need to speak louder no we're good okay
+great
+um so if you look at waves of Technology
+Innovation
+there tends to be waves where all the
+value of cruise to startups and waves
+where all the value of cruise to
+incumbents so if you look at the first
+internet wave for example a huge chunk
+of the market cap went to startups it
+went to Google it went to Amazon and
+then a chunk of it went in comments like
+Microsoft or apple and then you fast
+forward and you go to mobile and with
+mobile it was again kind of a 50 50
+split right like there was Instagram and
+WhatsApp but um you know CRM on your
+phone and there's a bunch of startups
+that were getting funded for serum on
+your phone it turned out to be
+Salesforce on your iPhone
+uh and then there's waves where all the
+value goes just to startups like crypto
+right there's really no incumbent value
+that's really been captured by crypto
+until now
+if you look at the first wave of ML and
+my first wave I just mean the last 10
+years obviously there's tons of stuff
+happening before that
+it seems like all the value roughly went
+to incumbents right and so when I think
+of all the various AI startups that I
+know got founded or funded or people
+invested in or worked on
+very few of them actually created any
+real breakouts right the biggest things
+were Tick Tock which is really a serious
+by dance Google Netflix with this
+recommendation engine
+um
+uh Facebook feed and I can't think of a
+single startup until this more recent
+era where there was startup value
+created and so I'm sort of curious
+looking back why did all the value go to
+incumbents and then what do you think is
+going to happen in this wave in terms of
+that split
+I I am fascinated by this question I've
+like studied it a lot across many
+different Industries I have nothing wise
+to say so I hope you have an answer
+um but this this question of like is it
+is it the rule or the exception the
+incumbents get more and more powerful
+it is actually like and which way is
+that going to Trend it is super
+non-obvious uh I think if you look back
+at like the you know history of
+companies since the joint stock
+Corporation you can kind of squint and
+tell yourself the story either way of
+the incumbents get more powerful or the
+upstarts always win is like the default
+um my current belief is that there has
+been something anomalous
+recently with big Tech uh where they
+like
+they've been more powerful for longer
+and and less beatable by startups than
+they're supposed to be
+um but I I do wonder if we're just like
+heading into a new world where this is
+the shape of things to come and the
+value of
+we've we've never
+we've had companies kind of this big
+before if you look at like fraction of
+GDP but we may never have had companies
+like this powerful and so if you look at
+what may continue to happen I don't
+think we can just say like oh you know
+we had like Standard Oil and they
+thought they were going to be huge
+forever and then all that stuff happened
+um if you think about the like if we
+believe that AI is the next wave and you
+look at the resources of the giant
+companies of today I think you can tell
+yourself the story of why they should
+benefit a lot
+um and on the other hand they don't get
+it they don't really get what's
+happening so startups are
+seem to have the momentum right now
+um
+I I think what I would say today is it
+will be the big companies that are able
+and I could open AI in this
+um
+to to create the most powerful models
+um but it will be
+startups that figure out how to like
+get the most value on top of those
+yeah it's kind of fascinating because
+2010 to 2020 was purely incumbent that
+was a weird one we had to Alex and Ed
+and we had CNN and we had rnns and we
+had Gans and we had like you know
+multiple different varieties of really
+exciting technology that made you think
+that something dramatic was going to
+happen and I feel like the last two
+years or three years have actually
+started to show that on the startup side
+right obviously there's things like open
+AI uh hugging face on the tooling side
+um you know Jasper and copy.ai you know
+there's more and more companies uh to
+your point I guess co-pilot is more of
+an incumbent thing but it really feels
+like finally it's going to be a mix
+again in a way that it wasn't for the
+decade proceeding and I don't know if
+it's a technological capability thing I
+don't know if it's a market thing maybe
+Founders are more focused on markets but
+that doesn't seem to be the case based
+on the companies I was involved with
+over the last decade in AI yeah I mean I
+think open AI is this weird like kind of
+one thing so I wouldn't try to like draw
+too many conclusions from it uh I I
+think we haven't seen this sort of like
+application Level companies emerge yet
+or at least not like I think there will
+be new trillion dollar AI application
+companies that start my guess is they
+haven't quite started yet maybe the
+first ones have
+um but I would bet in the next few years
+we see them get started uh
+and I think we haven't been able to say
+that in any category for a while like we
+are far from the first people to observe
+that the 2010s were this like weird mix
+of investors making a ton of money
+because we're in this like up elevator
+and evaluations went nuts
+um but a relatively small number of
+companies particularly in the later last
+three quarters of the decade that felt
+like they're going to be the like future
+trillion dollar platform companies
+um
+and and I don't know what what to make
+of that uh
+again if we let go all the way back to
+the sort of when this all started and
+the the sort of British government
+decided that they were going to create
+these like second order Sovereign things
+called joint stock corporations and and
+that led to this like enabled this just
+unbelievable that like one Innovation
+enabled all of these other things these
+other Innovations to happen and get to
+Market part of the implicit bargain was
+they were supposed to remain second
+order they're supposed to be like less
+powerful in the actual sovereign states
+and to the degree that that looks like
+it's to some degree changing
+and these companies do feel hard to
+compete with like how long does society
+tolerate that I think all these things
+are just like hard to predict
+if you look at um history as an analog
+and you look at mobile as an example the
+capabilities of mobile suggested a
+subset of the companies that ended up
+doing very well
+so for example you knew that people
+would message on mobile and so WhatsApp
+and signal and Telegram and all these
+things came up or you knew that cameras
+became the biggest mechanism by which
+people took photos and so you knew
+something like Instagram would exist
+although it was really hard to know a
+priority exactly the mix of features
+that would make it so magical like the
+founders of Instagram made it and then
+there was non-obvious things Uber you
+push a button and a stranger shows up in
+a car and you get in and you feel fine
+with it what do you think are going to
+be the characteristics of the
+application Level companies for AI that
+are going to work like what are the
+common threads that people should be
+looking at or looking for
+I mean I think we can
+say all of the sort of trade things at
+this point like I do believe that
+natural language is this new interface
+that's real and that's going to happen
+and and you know we will control lots of
+things not everything because sometimes
+a GUI is better but we will control lots
+of things by like telling a computer
+what we want
+um and
+and like this fact that we can generate
+any content that we want I think is
+going to like lead to a predictable but
+still huge set of things where you know
+maybe now we get to generate images but
+soon we'll like generate full video
+games or full movies or you know never
+ending Spotify playlists or whatever so
+we could talk about like the obvious
+things like that and there's like
+another category of
+automated knowledge work that I think we
+could also talk about is fairly obvious
+so we'll have ai lawyers AI medical
+advisors AI tutors
+um like each of those verticals I think
+will just get picked off
+um and then of course like to me the
+most interesting one but by definition
+the hard to predict one is the hard to
+predict stuff
+um where we'll just see these like
+very
+different things that happen when
+intelligence when first of all it's like
+an alien intelligence so it's hard for
+us to even sit here now and say what
+it's going to be good and bad at but
+also an alien intelligence that can run
+at like
+just this unbelievable speed and
+unbelievable cost Effectiveness we hope
+cost Effectiveness like the sad version
+of the world is where
+the trends out there is just like a
+market price for intelligence Society is
+willing to pay and so gpus go up in
+price by like a factor of 100 and so
+does energy and we don't get the happy
+version of the Revolution
+um but assuming we can avoid that which
+I think we can then then this world
+where like intelligence is super fast
+super cheap and Super Alien
+I'm excited to see
+yeah I think your point on knowledge
+workers is a really key one where it
+seems like the things that are working
+the best right now are highly repetitive
+white-collar casts where there isn't a
+good workflow and you kind of layer the
+ML on top of it so here's where the
+combining workflow plus ML and a
+knowledge worker Centric Tech Centric
+sort of world do you think the primary
+um
+uh approaches or the biggest companies
+are going to be text-based image based
+video voice like you have any opinion in
+terms of the format
+I I sort of don't think the modality
+will be the thing that matters the most
+I think it'll be like does the shape of
+the problem lend itself well to the
+limitations of AI
+um so can the shape of the problem
+tolerate you know breathtakingly good
+answers 99 times out of 100 and one
+totally wrong made up one one time out
+of a hundred
+um is the kind of feedback that you get
+from people using it something that the
+model can can improve on the the sort of
+human feedback and the usage data pretty
+well
+um does it does it like fit a nice sort
+of like AI workflow
+um so I think it'll be more about those
+things than can you and then you can do
+that in you know full computer using
+agent like just the chatbot whatever you
+want but it'll be like given the
+limitations of our current tools does it
+fit
+and where do you you mentioned earlier
+this difference between the the
+large-scale models and then the smaller
+bespoke customized approaches where do
+you think each of those will apply most
+I think if you have like just a rote
+task that is like super valuable and you
+want done again and again and again with
+you know some variation
+um these small models will be great and
+if you need the kind of like
+reasoning or thinking that that we like
+to think of as like special and human
+the big model should be way better at
+those
+it's interesting because when I talk to
+people who do research in the field
+basically everybody points out that they
+feel that GPT 3.5 or whatever the next
+eventual version will be always seems to
+be a step ahead of the rest of the
+industry despite the scale in terms of
+number of parameters other aspects of
+the models do you think the advantage is
+a or do you think the reason that the
+GPT models have had such a magical feel
+to them where others haven't had quite
+the same impact as that because of data
+and data quality is that
+it's a model design is it something else
+I'm sort of curious where you think that
+ongoing Advantage comes from
+I mean I think we do have the best
+engineers and researchers in the world
+and I know everyone says that about
+their company so you probably like
+shouldn't believe me either but I really
+think we do uh at like a very very high
+Talent density
+um
+and then I think we just like care about
+getting a lot of little things right
+it's no like there's like no I probably
+wouldn't tell you if there was but
+there's no like one secret like here's
+the single thing it's like we just it's
+like a lot of things that we just like
+we care
+yeah I think um one other thing that
+this kind of touches on is this shifts
+towards an increasing number of Open
+Source models and then AI safety and AI
+alignment
+and I'm sort of curious how you're
+thinking about the world relative to
+open versus closed source and you know
+where are you think each of those things
+will be used most
+I think it's great I'm happy to see the
+open source Bloom
+um I don't think
+I think there is like a capability level
+of systems where there is genuine danger
+like not just the risk to offend but the
+risk to actually cause like irreparable
+harm to the world that we should not
+open source
+um you know we don't open source nuclear
+weapons really either uh we decided
+we're gonna like have some controls on
+that as a society
+um but in terms of like image models and
+you know we just open source whisper the
+language model uh I think that's
+tremendously exciting and I am someone
+who thinks that lots of AI usage in the
+world is a good thing not a bad thing
+and I think open source is an
+interesting maybe one of the most
+interesting vectors for that to happen
+um we'll often Source more stuff I'm
+sure other people will open source more
+stuff we open source clip like a year
+two years ago I don't even remember now
+which really kicked off a lot of this
+whole thing and that was like you know
+we looked at that we sort of looked at
+the the safety issues there and decided
+that was a good thing to do
+um and we'll certainly do more in the
+future but yeah we're pro that
+one of the things I I similarly hear
+when I talk to a lot of different people
+working in the field is you know we
+initially had this concept of AI
+alignment which is how do we make sure
+that we don't have an existential threat
+from Ai and how do we align human uh
+future
+um
+uh hopes with the hopes of the eventual
+intelligent machines and then there's
+safety and safety encompasses alignment
+it encompasses will somebody get
+offended in some cases it seems to
+Encompass politics or certain political
+leanings
+um and when I talk to people in the
+field they seem to think that often
+companies don't launch a lot of stuff
+because of safety reasons the long
+amount whole Spectrum for example you
+know there's a few really big companies
+not open AI that are notorious for never
+launching even though they developed a
+lot of these really interesting core
+Technologies how do you what do you view
+as the impact of safety on the field and
+how do you think that evolves over time
+yeah it's a great question yeah the word
+has become so overloaded that I think
+it's like totally meaningless and you
+have people who like only use it to mean
+like
+models shouldn't offend or say something
+that they perceive as toxic and but if
+you're talking about AGI safety at all
+you're awful and you're you know
+distracted from other issues and then
+you have people who say well all that
+matters is Agi safety and if you're
+trying to distract with you know kind of
+responsible AIS today then you're just
+like hiding you know you're like
+defocusing from what matters and so I I
+think like
+in my own language I have tried to
+always differentiate what I'm talking
+about because I think they both matter
+um we have taken a lot of flack or
+shipping models uh you know we put now
+quite some time ago we put gpd3 in an
+API and that that was not a popular
+decision it's like How Could You release
+this it's so racist it's so toxic and
+what we said is we've got to learn from
+content of reality to make this better I
+want to do it while the stakes are very
+low and we were then able to improve it
+quite quickly
+um and if you use the current models in
+our API
+um I think you will find in terms of the
+model not saying stuff that is likely to
+offend unless you wanted to
+um it's pretty good and like generally
+speaking we think that Society will say
+here are these broad categories of what
+we agree a model should never do but
+then within that there's going to be a
+lot of plurality and the models are kind
+of you know should do what Their user
+wants like
+models
+sub AGI models doing what a user intends
+within some very broad bounds I think is
+a reasonable thing for us all to Aspire
+to and
+I think that if we try to say like you
+know we open AI get to make all of the
+decisions about what a model can ever
+say like that that is going to be and
+should be really unpopular
+um
+and I think by learning with contact
+with reality by deploying these models
+uh by seeing how people try to misuse
+them we we have been able to actually
+learn pretty quickly and a lot of the
+lessons have not been the obvious thing
+so the people who kind of like say ah
+you should never deploy you can't
+guarantee all of these things like you
+know Google is a famous example of this
+I think that's just wrong
+um and I also think from the other
+direction this idea that like you know
+we're gonna go work in secret in a lab
+and build AGI and then drop a super
+powerful AGI in the world all at once is
+also wrong
+um that's like a very high stakes
+decision it's like much better and it
+doesn't give like people and
+institutions time to adapt and learn and
+think
+um one of the things I think open app
+has done well
+although I realized some people disagree
+with us is push the Overton window on
+AGI
+you know talking about AGI five years
+ago was a very crazy thing people really
+didn't take you seriously talking about
+AGI safety crazier
+um and now people are like oh yeah egi
+is going to happen of course like yeah
+that AGI safety thing yeah we got to get
+that right really if we don't
+um and so if you just like
+moving that so that more people in the
+world get to discuss this gets away in
+get think about what they want get to
+like really wrestle with the the
+implications of all this we think is
+really important
+um
+on the AGI safety front uh I do think
+the the issue of how we align a powerful
+AGI is really important but I also think
+that the people who sat in a room and
+tried to do this in like Microsoft Word
+instead of the S code got it
+from what we can see right now pretty
+wrong
+um and
+and they're very smart extremely smart
+competent caring thoughtful people
+um I think there's just a limit to how
+much progress you can make without
+seeing how the technology tree unfolds
+we talked earlier if we were in this
+world of RL agents that were trying to
+like meet each other in a simulation
+um that's very different than if the
+first thing that happens is you develop
+very non-agentic language models that
+you can like understand what they know
+you can change it you can you can kind
+of like align it in all these different
+ways you can have them talk to you about
+what they're doing there are still a lot
+of problems about inner misalignment
+that may emerge and that we have to have
+different ways to measure but if you
+think about how different the shape of
+the AGI alignment problem that we face
+is now and what our toolbox looks like
+for it and kind of the problems that we
+have to get right and in what order
+versus what the just like absolutely
+accepted consensus reality was it's
+really different and so this is another
+reason why I think you have to
+you you have to sort of like
+work on safety
+capabilities and Alignment together and
+then they're not orthogonal vectors
+at all they're not quite the same Vector
+either they're pretty closely aligned
+and treating this all as one big
+technical problem that we have to get
+all of right I think is how we're going
+to solve it
+if you look at the next 10x 100x
+thousand X in performance for AI models
+irrespective of the metric that you want
+to choose is the metric that matters
+where do you think that breakthrough
+comes through is it chips is it
+algorithmic is it engineering deficiency
+is it something else is it scale
+I think it'll be like all of those
+things multiplied together
+um we will come up with better
+algorithmic ideas we'll get faster chips
+we'll figure out how to use more of them
+for one single model training run
+um we will get better data we will get
+better we will get better ideas on top
+of the pre-training and all of this
+multiplies together
+um
+I suspect that there exists out there
+some
+algorithm or some architecture that is
+as much of a step forward as the
+Transformer was
+um I really hope we find it uh
+I think there's like a lot of work to do
+there
+um and then on the hardware scale yeah
+that's that's going to keep going
+so where do you think we are in five
+years or ten years so it's 20 27 or it's
+20 32. what do you think the state of
+the world will be
+I think we'll have like
+superhuman intelligence by 2032 I would
+guess
+in 10 years we'll have like uh AGI
+in what ways is GP whatever the current
+gbt thing we have in the API now I get
+exactly a call but what in what ways is
+the best model out there right now not
+in GI
+in what ways do you think it is I mean
+there's obvious um super intelligence
+right I mean we've we've had so it's
+definitely not 15 years but in terms of
+sort of general purpose intelligence oh
+your question is when we have legitimate
+super intelligence well that could be
+more than 10 years
+um I hope that's more than 10 years if
+you if you sort of think about the
+um like the quadrant that I think was
+still in the field the two by two Matrix
+that people disagree about you have like
+short timelines and long timelines till
+AGI and then the ramp from AGI to ASI
+super intelligence you have whether that
+is a slow ramp or a faster
+and I hope we are in the short timelines
+slow ramp world I think that would be
+like the safest and the best and easiest
+for us to adapt to
+um
+you do think we'll have some form of
+like general intelligence in a machine
+in 10 years I do yeah
+okay and then um what do you think are
+the problems that this general
+intelligence will help solve first for
+Humanity if any
+um
+I think there's like a lot of debate in
+the exact order of how this is going to
+work like you know does the is it easier
+well actually before I even answer that
+if we if we look at the historic I I
+love looking at predictions in the
+future from the recent past so if we go
+back five years again the consensus
+wisdom would have been first we have the
+physical jobs automated the truck
+drivers the factory workers whatever
+then we have the like easy white collar
+jobs then they're really hard high
+cognitive labor White Collar jobs like
+mathematician or whatever and then
+finally if ever because maybe creativity
+is like magic and human and somehow like
+outside the realm of science maybe
+eventually we get the creative jobs and
+obviously that prediction was like
+perfectly wrong for I think quite
+interesting reasons
+um
+and we could sit here now that we kind
+of know that's going to be the shape and
+talk in each of those categories like
+well is it artists first is it visual
+artist first and then musicians or is
+there some reason that's wrong and then
+like is it going to be the AI doctor or
+the AI lawyer first and is that really
+important
+but but in some other way I would say it
+just doesn't matter and the fact that
+like
+cognitive labor is not not necessarily
+going to get replaced but going to get
+hugely augmented co-pilot style pretty
+fast and all these things
+um where each of us are just going to be
+like way more productive at what we do
+and then someday yes it will be
+automated we'll find new things to do at
+that point but I think most current jobs
+except the ones that we don't want to be
+automated or like we want them to remain
+like high status or we really want a
+human involved other than that I think
+most things do get get automated
+um
+I sort of think whether
+one thing happens in 2031 or 2032 and in
+what order it's it is somewhat
+interesting it does somewhat matter but
+but the main thing is that like it's all
+gonna happen
+yeah it's interesting uh to your point
+on self-driving or other things I
+remember six seven years ago multiple
+Congress people were doing tours with
+Silicon Valley people basically asking
+what should we do with all these
+displaced truck drivers that are coming
+and of course nothing happened so it was
+an interesting interesting yeah
+um
+what do you think happens to humanity
+and so I think there's almost like three
+ages to mankind or to compute right
+up until recently almost all compute was
+human and then now we're in kind of this
+mixed era
+and then we're probably going to move
+into an era where most of the compute in
+terms of actual impact of the world is
+going to be completely driven by
+machines we're kind of in this
+transition phase
+do you think AGI eventually subsumes us
+are we is is biology just a Bootloader
+for
+a future machine intelligence
+um
+certainly the future will be like and
+what humans do and how we spend our time
+and you know what is made available to
+us will be really quite different but
+that's been the case for a kind of like
+life before and after every
+technological revolution in history
+um I do think this one is going to be
+the biggest one ever but I suspect
+that's a mistake and it's just each one
+gets bigger and there will be something
+like far more
+huge on the other side that we can't
+like think about trying to think about
+artificial intelligence before the
+computer Revolution would be like before
+the Industrial Revolution at least that
+would have been tough
+but do you think it's a um technological
+leap or do you think it's a shift in
+terms of introducing a new species
+that's competing with us because it
+seems like at some point you hit a
+transition I think if we're in any world
+where it's like a US versus them
+situation that's quite bad
+and we just shouldn't go there which I
+think means some version of emerged at
+least for some of us
+um or as my co-founder Ilya likes to say
+you know we just we build an AGI that
+really loves Humanity and that sounds
+sort of silly and dismissive but I
+actually think it's like a totally
+reasonable strategy but if it's but like
+any of the kind of like Us Versus Them
+competition I think is bad now I do
+suspect that even if we think like the
+merge is good and a lot of people are
+going to do that really long term there
+will be many people who don't want to I
+think human drives will sort of be
+remarkably the same as they have been
+for tens of thousands of years and there
+will be like I don't know maybe it's
+like an exclusion zone or something
+where if you want to like you know live
+like no AGI life on Earth you do that
+and if you want to merge and Goth
+explore the Stars you do that like
+you know these things are like fun to
+speculate about
+um but I think pretty hard to say from
+here uh the one thing that I feel
+confident about is like
+we should avoid the US versus them
+dynamic in one of the many ways we can
+choose to do that
+yeah it makes a lot of sense I guess I
+always wonder we may want to avoid that
+Dynamic but if a new species emerges
+it's going to have its own utility
+function it's going to have its own
+drivers and we'll effectively have a
+self-reproducing self-editing
+digital life form that can reproduce at
+scale as long as you have enough compute
+available and then there'll be some
+physical substantiation of those forms
+right there'll be Advanced Robotics and
+other things
+yeah I think the whole like survival of
+the fittest version of evolution is over
+thankfully because that that wouldn't go
+well for us but I I think it gets to be
+much more directed here now and you know
+we get to think and reflect and
+decide how we want this to go uh and
+again I think there's multiple good
+options and I think society as a whole
+should get to like weigh in on which
+path we go down
+I think people often um try to
+distinguish between Consciousness and
+sentience
+um how do you do you think that the GPT
+models are conscious I don't actually
+know what the difference between those
+words is
+um census is a specific form of
+self-awareness while Consciousness means
+you're able to uh
+process and interact with your
+environment in an intelligent way
+so sentience is like the I am awareness
+I'm contract I'm aware of myself and
+that Consciousness is just like
+then what I'm aware of the world but not
+necessarily my own role in it
+there's a really good book called um I
+think it's blind sight that gets into
+sort of this fine line between these two
+forms of intelligence in some form
+um maybe let me let me change the
+question slightly uh versus getting into
+the semantics of these things
+um in whatever definition you want to
+use how do you think about the
+consciousness of gpt-like models today
+um
+I mean I think Descartes was basically
+right about this I can be like sure of
+my own Consciousness and that is the
+beginning and the end of all certainty
+like I can't be sure your conscience are
+not much less gpt3 I think it's more
+like tell me that actually
+I think it's more likely much more
+likely you are but like I I don't like
+what would ever convince me that an AI
+is conscious like if you ask gpp3 if
+it's conscious it will tell you yes
+um if you explain that it's you know
+what it is it'll say okay now I agree
+with that
+um but future models will be much more
+convincing and and like how will know
+I think is like very interesting like
+late night Potter
+um I
+I think there are a lot of tests we have
+talked about to devise how
+how we would be more or less confident
+if a model was conscious
+um but we don't have anything yet where
+I'm like yes I would like to stake my
+life that that isn't this will be an
+accurate test
+um so I think we have like promising
+ideas but no certainty if gpt3 is
+conscious it is an extremely alien form
+of Consciousness indeed like think about
+what a strange thing that like
+this thing is just sitting there asleep
+someone passes a prompt to it the energy
+flows through forward once it's awake
+it's conscious for that moment it gives
+an answer and then it's like gone again
+and everything that was in that context
+is just like lost so it's this Frozen in
+Time
+set of weights I guess I could more
+likely believe that it was like somehow
+conscious during the training process
+even that feels unlikely to me although
+I express uncertainty and think this is
+like sort of a question outside the
+realm of science
+um or at least outside the realm of
+something that I feel like I know how to
+be certain about uh
+but I could I think all I could say is
+there are there are for my own
+perception of Consciousness there are
+things that I
+believed to be important with no
+certainty that gpt3 does not do
+does not have as positive architecture
+it doesn't you know so that seems
+unlikely an interesting thing I heard
+recently and then I'll shut up about
+this clearly I have nothing definitive
+to say is
+a hard question
+um
+one of the someone proposed this idea
+that the The Human Experience of
+Consciousness is that we can't predict
+the outputs of our own neural network
+and so we have what feels like this like
+Observer and this inner monologue and
+they feel like separate things
+um
+but also these neural networks are the
+artificial neural networks are going to
+get so large and complicated that they
+themselves can't predict the outputs
+either
+and so have the same subjective
+experience
+so I'm not going to move to some
+questions from the audience and these
+were inputted as people signed up to
+attend and then if we have a little bit
+extra time we can do some some broader q
+a
+um one question that came up is what are
+beliefs about AI that you held before
+that you now believe to be incorrect
+and what is the most recent big update
+to your thinking more generally in the
+other direction or either
+you know I sort of
+did know when we started openai
+at the beginning of 2016 how important
+scale is going to be
+but I clearly didn't act like it and I
+think I somehow hadn't internalized it
+and we set up the company in the wrong
+way we focused on the wrong things
+um
+and then there was like a moment I
+remember it so clearly it was in the
+winter one year I remember I was sitting
+it was forming outside where I like
+really got religion on this and I was
+like damn I was really wrong we should
+have gone all in on this we had not been
+acting like it at all we're just gonna
+go do it so that was like
+that was this really weird mistake I
+thought a lot about that where I
+intellectually
+was right about everything and all of my
+actions were wrong
+what do you think is inefficient heart
+or tedious for an approaches to AI
+inefficient hard or tedious
+um
+it actually reminds me a lot of the very
+of what I've heard about like the very
+early days of computer programming where
+we just have terrible tools and so there
+are these things that we do
+in AI infrastructure or like how we rack
+up servers or the whole stack that will
+in a few years be like fully automated
+and the things right now like teams of
+people there will be like great
+Frameworks and Tech stacks and like
+equivalent to aws's foreign will just
+push a button it'll happen
+um but we are very much still in the
+like painful early part of the tech
+rollout
+what is a world where open AI becomes a
+hundred times more successful but in a
+direction that would disappoint you
+a lot of answers to that question
+um
+I mean I I think there are a lot of
+things that could happen
+like one one of we set up this structure
+called a profit structure
+um because we did not want the incentive
+to make unlimited money this was another
+thing that at the time people were like
+these people are like you know
+incredibly self-indulgent idiots that
+now I think actually like looks fairly
+prescient and you see around the office
+people making different decisions than
+they would as well-meaning as as anyone
+is if they have the incentives for us to
+just like grow infinitely so I think we
+got the financial incentives right but
+there are a bunch of like power
+incentives that I don't think we've
+thought about enough yet and the way
+that I think
+that could go wrong is we become like
+way more successful we are we we are
+confident that we have like
+the right Financial incentives in place
+the right governance incentive
+mechanisms in place
+um but somehow like we accumulate too
+much power before we figure out how to
+like dissolve it and
+that goes badly
+where do you think ml changes the game
+for movies animation and video games
+um I think we're already seeing this
+like the you know the video games where
+like people are making their own art
+they're designing their own persistent
+characters
+um you're seeing the very beginning of
+like very short
+extremely short videos I don't even call
+them movies yet
+um you're seeing artists do incredible
+things like one of the fun things for me
+is to watch how much better
+the results that an artist gets out of
+Dolly than I do like there is there is
+something there that's really cool
+um and I think all of this is like you
+know
+the first one hundredth of one percent
+and it's going to go much further but
+you can see what's going to happen there
+and it's very cool
+massively massively powerful tools for
+creators
+if you look at technology waves
+um they tend to accrue first to
+technology companies and then other
+Enterprises adopt them and if you look
+at the first set of machine learning
+platforms
+they've been adopted in with some
+Silicon Valley companies and then
+eventually they turn into Services
+models for beginner prizes in part
+because of a lack of human capital at
+the Enterprises you know they just don't
+have the people to go and Implement
+things and in many cases they aren't
+even doing like linear they're not even
+doing regressions right they just
+they're not quite there yet at what
+point do you think AI will impact every
+Enterprise and how do we get there
+one of the things that I love
+about AI is uh or at least the direction
+it's going right now and this may not
+continue to be the case the more you
+know about the AI about AI the field the
+worse you are at getting value out of
+the current models and so if you watch
+like an AI expert
+take one of these models and think about
+what they they bring all of the baggage
+and the stuff that's wrong with it if
+you just go take it to like you know
+random person in a non-techological
+Enterprise and say hey this is this
+magic box you type in whatever you want
+and it'll give you some response they
+figure it out much much faster they come
+at it with a beginner's mind in a good
+way you also see this by the way with
+the difference of like kids and adults
+and how they use gpt3 or dolly or
+whatever
+um and so I am hopeful
+based on what we've seen so far that
+this is going to be a surprisingly
+democratizing technology and it won't
+reward deep technological expertise
+it'll reward like knowing your problem
+space really well or being really
+creative or coming at something from a
+refresh angle
+okay uh we have about we have a few
+minutes left so I was hoping we could do
+two to three questions from the audience
+and then we'll have about an hour of
+networking here at notion afterwards so
+um if there's one or two questions that
+people want to ask I would like hard
+questions
+and do the mic
+well I'm super lucky to be asking this
+question
+um so doctor
+um Michael Levin was on The Lex
+agreement podcast recently and he's a
+synthetic biologist at the University
+Tufts University I think so
+since watching that I went on this like
+deep Rabbit Hole I watched all his
+lectures and stuff so he's created these
+new things called xenobots which use Gap
+Junctions at the cellular level to
+message paths molecular information
+when are we going to connect the
+synthetic biology primitive programming
+infrastructure stuff to just like
+training GPU clusters with lots of data
+to get us to you know these models
+that's my question sorry I mean like
+when will we build biologically inspired
+computers or when will you just like
+plug your brand in neural link Styles
+somehow
+well I guess I see a disconnect between
+like what the xenobot depends on which
+is different than what computers depend
+on which is just electricity these
+xenobots use electricity to pass the
+molecular information but they they they
+they're basically
+frog cells so they require you know what
+normal
+um multicellular your life forms require
+which is like water and oxygen and that
+sort of thing like computers don't but
+wait I guess computers kind of do
+require water actually like cooling I
+think we're just asking when do the
+world start to intersect because
+Michael's domain is very distinct from
+sort of you know uh matrix
+multiplication sort of you know large
+optimizations of these kind of uh you
+know neural Nets right it just seems
+like a different domain it seems useful
+to maybe
+cross pawn it potentially maybe but I'm
+sort of a believer in like information
+Theory here and there were all of these
+reasons that biological intelligence
+evolved the way that it did and all of
+these like extremely difficult
+constraints and quite miraculous things
+that come out of it like the the brain
+does do amazing stuff and amazingly
+power officially in the outer loop of
+evolution also because it was like quite
+a wide search space but
+but I would bet you can simulate all of
+the stuff you need in Silicon
+without
+having to like complicate the process
+and and probably you should just sort of
+you know say transistors are great we're
+going to close computational simulation
+leave it at that
+yeah yeah sorry this is thank you thanks
+do we have enough uh information in the
+internet to create AGI so if you
+contrast it with it yes we have a
+continuous video feed to our eyes and on
+the internet we only have like a subset
+of that
+yeah we're confident there is
+we think about this and measure it quite
+a lot what gives you that confidence is
+it the size of the knowledge base is it
+complexity is it one of the things that
+I think openai has driven in the field
+um is it's been really healthy is that
+you can treat
+scaling laws is a scientific prediction
+you can do this for compute you can do
+this for data but you can measure at
+small scale and you can predict quite
+accurately how it's going to scale up
+how much data you're going to need how
+much you're going to need how many
+parameters you're going to need when
+you know when the generated data gets
+like good enough to be helpful
+um
+and the internet is like there's a lot
+of data out there
+um
+there's a lot of video out there too
+more questions Maybe
+I've heard three or four definitions of
+prompt injection so we just say what you
+mean there
+I I think that that is going to be a
+combination of training models to
+act in specific ways to be aware of that
+to sort of like make it clear when
+that's happening
+um and then also the set of tools on top
+of it but I think we'll be able to go
+pretty far in the actual model itself
+um
+knowing
+what's happening and making you aware of
+what's Happening
+well
+yeah I mean I think if we're depending
+on like prompt stopping at the beginning
+of a prompt to make it safe yeah like
+that's not the world we should be in
+anyway and so you you are seeing some
+some things now where to like debias a
+model or whatever people are like
+silently packing their prompt at the
+beginning
+that I don't think that's anyone's
+favorite long-term solution
+um and I I think as you've pointed out
+there's like many reasons why that's bad
+um and
+that's like I don't think that's still
+what we're gonna be even like one or two
+years from now
+um there will be like other cases where
+I think even in a world where we're not
+in on that projection still leads to
+weird behaviors
+um but I think the models can be aware
+when it's happening can like alert
+people like oh I have these conflicting
+instructions in my prompt here's how I
+thought about balancing them you know
+first you told me never do this thing
+then always do this thing and know this
+uh one last question
+one more from the back could we have
+could we have an AI winter and what
+might cause it yeah of course
+um I I I think like
+we won't have one very soon because even
+if we never figure out another research
+idea the economic value from the current
+Paradigm and how much further that can
+be pushed is going to carry us for many
+years to come but it is possible however
+unlikely that we are still missing like
+the key idea uh to go beyond behavioral
+opponing and these models are going to
+be like stuck at human level
+forever uh there's a bunch of reasons
+why I don't think that's true but if
+anyone tells you that we cannot possibly
+ever have another winter in this
+research field you should never believe
+them
+oh well thanks so much to notion for
+hosting thanks everybody for coming
+um as mentioned
+y'all are welcome to um hang out for the
+next hour or so I think uh you know 90
+of the audience are people who are
+working actively in this field is as
+Founders or Engineers or product people
+or um or Founders so uh please hang out
+um have a good time and in about an hour
+notion will kick you out and thanks
+again thanks for having me

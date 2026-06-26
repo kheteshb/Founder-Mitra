@@ -1,0 +1,3 @@
+title,url,source_name,author_or_host,published_at,source_type,primary_or_secondary,transcript_available,transcript_url,video_audio_url,approximate_length,topic_tags,relevance_score,include_in_corpus,inclusion_reason,raw_metadata_json
+"Sample Blog Essay","https://example.com/blog-essay/?utm_campaign=test&utm_content=button","Example Blog","Sam Altman","2020-05-01","essay","primary","true","","","6 minutes","ambition, founders",9,"yes","Useful sample CSV row.","{""fixture"":true}"
+"Sample Secondary Profile","https://example.com/profile?ref=keep&utm_source=remove","Example Magazine","Profile Writer","","profile","secondary","no","","","12 minutes","leadership; worldview",6,"maybe","Serious secondary sample.",""
